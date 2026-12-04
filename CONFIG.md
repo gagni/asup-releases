@@ -78,7 +78,7 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 | Features | `disabled_features`, `enabled_features`, `disabled_widgets`, `widget_agents` |
 | aSup's MCP servers and skills | `disabled_mcp`, `mcp_targets`, `mcp_agents`, `office_agents`, `skill_choices` |
 | Terminal | `terminal_shell` (null: `$SHELL`, or `pwsh`/PowerShell on Windows), `terminal_font_size` |
-| Sessions | `keep_alive_grace` (30 minutes; 0 off, 4294967295 unlimited), `resume_minutes` (30), `idle_minutes` |
+| Sessions | `keep_alive_grace` (0 off; minutes, 4294967295 unlimited), `keep_alive_checked` (false), `resume_minutes` (30), `idle_minutes` |
 | Notifications | `notify_*`, `quiet_hours`, `quiet_start` (22), `quiet_end` (7) |
 | Web | `web_*` (cache size, purge, sleep, number of agent browsers) |
 | SSH | `ssh_timeout` (20), `ssh_keepalive` (15), `auto_reconnect` |
@@ -155,7 +155,8 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
       "env": { "API_KEY": "..." },
       "agents": [],
       "workspaces": [],
-      "disabled": false
+      "disabled": false,
+      "disabledIn": []
     },
     "remote": { "type": "http", "url": "https://example.com/mcp", "headers": { "Authorization": "Bearer ..." } }
   }
@@ -165,6 +166,8 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 - `type`: `stdio`, `http` or `sse`. Names: `[A-Za-z0-9_-]`, 64 characters at most.
 - `workspaces` empty = every workspace; otherwise ids from `spaces.json`. `agents` empty = every
   agent.
+- `disabled`: off everywhere; `disabledIn`: off in these workspaces only. Ids of deleted workspaces
+  are dropped; a server kept only to deleted workspaces is switched off, not made global.
 - Read once per run: a change applies at the next start.
 - aSup's own `asup_*` servers are switched in `settings.json` (`disabled_mcp`, `mcp_targets`,
   `mcp_agents`), not here.
@@ -248,14 +251,14 @@ both `.sealed` and `.key` (losing that store's other secrets) and write the `.js
 
 ## 9. Recipes
 
-Turn keep-alive off and pick a terminal shell (Linux):
+Keep agents and terminals 30 minutes after aSup is killed (keep-alive is off by default) and pick a terminal shell (Linux):
 
 ```bash
 f=~/.config/asup/settings.json; cp "$f" "$f.bak"
 python3 - "$f" <<'EOF'
 import json, sys
 p = sys.argv[1]; s = json.load(open(p))
-s["keep_alive_grace"] = 0
+s["keep_alive_grace"] = 30
 s["terminal_shell"] = "/bin/bash"
 json.dump(s, open(p, "w"), indent=2)
 EOF
@@ -266,7 +269,7 @@ Same on Windows (PowerShell, no BOM):
 ```powershell
 $f = "$env:APPDATA\asup\config\settings.json"; Copy-Item $f "$f.bak"
 $s = Get-Content $f -Raw | ConvertFrom-Json
-$s | Add-Member -Force keep_alive_grace 0
+$s | Add-Member -Force keep_alive_grace 30
 $s | Add-Member -Force terminal_shell "cmd.exe"
 [IO.File]::WriteAllText($f, ($s | ConvertTo-Json -Depth 50))
 ```
