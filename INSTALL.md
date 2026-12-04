@@ -57,7 +57,8 @@ asup --version
 
 - Any folder you can write works. Self-update replaces the binary in place, so keep it in a
   folder you own, and keep the name `asup` (another name turns self-update off).
-- At each start aSup writes `~/.local/share/applications/asup.desktop` and its icon (menu entry).
+- At each start aSup writes `~/.local/share/applications/asup.desktop` and its icon (menu entry,
+  and « Open with » for files and folders).
 - Shared libraries needed: `libxkbcommon0 libxkbcommon-x11-0 libxcb1 libpipewire-0.3-0
   libfontconfig1` (Debian names) and a Vulkan driver (Mesa or the GPU vendor's).
 - Optional: `pactl` / `pw-record` / `paplay` (audio), KWallet or `secret-tool` (only to import
@@ -86,7 +87,7 @@ Copy-Item "$env:TEMP\asup-light-<version>-windows-x86_64\asup.exe" "$dest\asup.e
 | Command | Effect |
 |---|---|
 | `asup --version` | Prints the version and exits (touches no file). |
-| `asup [HOST:]DIR` / `asup FILE...` | Opens a folder (on an SSH host) or files. |
+| `asup [HOST:]DIR` / `asup FILE...` | Opens a folder (on an SSH host) or files. A local folder opens as a folder workspace (forgotten when closed); a file in the open workspace holding it, else in its Git repository's (or own) folder workspace. While aSup runs, the window already open takes them and the launch exits. |
 | `asup --home DIR` | Uses `DIR/{config,data,state,cache}` for everything (sets `ASUP_HOME`). |
 | `asup --incognito` | Throwaway home, deleted at exit. |
 | `asup --client HOST` | Window of a remote aSup (`user@host[:port]`). |
