@@ -1,0 +1,27 @@
+{
+  "id": "asup.pdf",
+  "kind": "addon",
+  "name": "asup-pdf",
+  "version": "1.1.16",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.16/asup-pdf-linux-x86_64.asupx",
+      "sha256": "98960497ef5dbaed26624ea0b9224617e53ee55aff0a6fbad62a88c51575d552",
+      "size": 8533784,
+      "version": "1.1.16",
+      "source": "97bacc648a3adbc3828503913af4a3bfa661516dce3c092a9acc2d2a27f07745"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.16/asup-pdf-windows-x86_64.asupx",
+      "sha256": "fb2d99270c79da1326debdd8fae0d3caa4d57f6df019caeaee5b163f90ce4b29",
+      "size": 8526892,
+      "version": "1.1.16",
+      "source": "ef187245e5de0a3a3cc7c4c89706aef05b61571b6af11311f5ae22982a247698"
+    }
+  ]
+}
