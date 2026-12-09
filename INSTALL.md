@@ -15,6 +15,8 @@ Releases live on the public repository `gagni/asup-releases` (the source reposit
 - Assets of the GitHub release `v<version>`:
   - App: `asup-light-<version>-linux-x86_64.tar.zst`, `asup-light-<version>-windows-x86_64.zip`
   - Add-ons: `asup-<name>-linux-x86_64.asupx`, `asup-<name>-windows-x86_64.asupx`
+  - Android app (phone client): `asup-mobile-<version>-android-aarch64.apk`, signed; not in
+    the catalog. Install it from the phone (the same key updates it in place).
 - x86_64 only. No macOS package.
 
 The archive holds one folder `asup-light-<version>-<os>-x86_64/` with a single file: `asup`
