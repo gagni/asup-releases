@@ -5,22 +5,22 @@
       "id": "asup",
       "kind": "app",
       "name": "aSup",
-      "version": "1.1.16",
-      "notes": "aSup 1.1.16",
+      "version": "1.1.17",
+      "notes": "aSup 1.1.17",
       "assets": [
         {
           "os": "linux",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.16/asup-light-1.1.16-linux-x86_64.tar.zst",
-          "sha256": "72039bed6b51fb224de3315f28d79e1fcdad233fad392b8561d84c5614af43da",
-          "size": 233843260
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.17/asup-light-1.1.17-linux-x86_64.tar.zst",
+          "sha256": "0f987ab2985c0b7db8adb288e22dac37ed5947c19ecbbd8ed32db8b31b8f94fb",
+          "size": 233844936
         },
         {
           "os": "windows",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.16/asup-light-1.1.16-windows-x86_64.zip",
-          "sha256": "4883640b1ef385ddcc5fa99d9e6f0a51bc2e296512b45f29779204e6657b717a",
-          "size": 239955536
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.17/asup-light-1.1.17-windows-x86_64.zip",
+          "sha256": "8d343266d2d2fccf260ed59f6ce7de9086659f7ddfb9dc5b3050e55f86842348",
+          "size": 239955322
         }
       ]
     },
