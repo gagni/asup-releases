@@ -1,0 +1,27 @@
+{
+  "id": "asup.netcdf",
+  "kind": "addon",
+  "name": "Grids (NetCDF, Zarr, GRIB)",
+  "version": "1.1.20",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.20/asup-netcdf-linux-x86_64.asupx",
+      "sha256": "9539c0276e9c74755130b6eb5f22296d1ad245463c95485bed06da293e569d2c",
+      "size": 11197710,
+      "version": "1.1.20",
+      "source": "7a3667ebb67e70b4f36647dad74c60e1313ff1f149e6ac36ec45f5adfdd9dead"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.20/asup-netcdf-windows-x86_64.asupx",
+      "sha256": "c435479dc1fd99b25f7829755cc6724b98a6f91061139b1744a1bad025e41c7b",
+      "size": 11877509,
+      "version": "1.1.20",
+      "source": "5a461306400edd5860b5f12b3edcaf1432186f2f563a5388dcf680799a01738a"
+    }
+  ]
+}
