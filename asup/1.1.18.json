@@ -1,0 +1,23 @@
+{
+  "id": "asup",
+  "kind": "app",
+  "name": "aSup",
+  "version": "1.1.18",
+  "notes": "aSup 1.1.18",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.18/asup-light-1.1.18-linux-x86_64.tar.zst",
+      "sha256": "8ed4e9588646f92c0adc945b73f87c145a13aaa937585011c725babd66814132",
+      "size": 235249296
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.18/asup-light-1.1.18-windows-x86_64.zip",
+      "sha256": "19287e9d5f52e09a9f89a25c02df3ba9529d4f8fa2edac5435d30b667f38a69b",
+      "size": 241235341
+    }
+  ]
+}
