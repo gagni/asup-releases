@@ -219,6 +219,25 @@ To seed a sealed store from a script: with **no `<stem>.sealed` yet**, write
 plain file. When a `.sealed` file exists, the `.json` is ignored: use the interface, or delete
 both `.sealed` and `.key` (losing that store's other secrets) and write the `.json`.
 
+### Password at startup (whole `<config>` sealed)
+
+Optional, off by default (Réglages › Fichiers et données › Chiffrement; spec 0013,
+`crates/asup-core/src/config_lock/`). On, the whole shared `<config>` folder (every profile) is
+sealed in `<config>.sealed/`: `lock.json` (Argon2id parameters, the data key sealed under the
+password and under the recovery key), `manifest` and `blobs/` (AES-256-GCM).
+
+- At launch a window asks the password (or the recovery key, which then asks a new password). The
+  folder is opened in `$XDG_RUNTIME_DIR/asup-config-<tag>` (memory; on Windows and macOS the
+  user's temporary folder) and `<config>` becomes a link to it: files are read and edited there
+  as usual, while aSup runs.
+- The keeper `asup --config-keeper` reseals changed files every 2 s. 10 s after the last aSup
+  window process ends it erases the open copy; the link then leads nowhere and writes through it
+  fail. Processes that outlive aSup (folder syncs, build queue, `asup --server`) read no
+  configuration while it is locked.
+- Enabling applies at the next start; disabling gives back a plain folder when aSup closes.
+- Editing files without aSup running: start aSup (the folder is open), edit, then quit.
+- `<data>` and `<state>` are not sealed (sealed stores above keep their key beside them).
+
 ### Secrets for agents
 
 - MCP secrets reach agents as `ASUP_MCP_SECRET_<SERVER>_<KEY>`.
