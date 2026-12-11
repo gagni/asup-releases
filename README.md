@@ -151,8 +151,8 @@ aSup without the interface: [CONFIG.md](CONFIG.md).
 
 - **Docs, Sheets and Slides** (add-on): Word, Excel and PowerPoint files, edited in pure Rust.
 - **PDF** (add-on): annotate, fill and create forms, sign, OCR, redact, compare, edit text and images.
-- **Images**, **Montage** (video), **Boards** (UX/UI design), **Dashboards** and **Grids** (NetCDF,
-  Zarr, GRIB) as add-ons; **Diagrams** built in.
+- **Images**, **Montage** (video), **Boards** (UX/UI design) and **Dashboards** as add-ons;
+  **Diagrams** built in.
 - **Web tabs and the agents' browser** (add-on): screenshots, console, network, performance traces and
   Lighthouse audits for your agents.
 - **Screen recording**, screenshots and a color picker.
@@ -226,7 +226,6 @@ use. Without an add-on, its feature is simply hidden.
 | <img src="assets/icons/asup.boards.svg" width="28" alt=""> | [**Boards**](extensions/asup.boards/README.md) | UX/UI design boards that agents draw and edit | ≈ 10 MB |
 | <img src="assets/icons/asup.dashboards.svg" width="28" alt=""> | [**Dashboards**](extensions/asup.dashboards/README.md) | Dashboards with alerts and probes | ≈ 22 to 32 MB |
 | <img src="assets/icons/asup.vision-engine.svg" width="28" alt=""> | [**Vision**](extensions/asup.vision-engine/README.md) | The architecture map of your projects | ≈ 10 MB |
-| <img src="assets/icons/asup.netcdf.svg" width="28" alt=""> | [**Grids**](extensions/asup.netcdf/README.md) | Gridded data: NetCDF, Zarr, GRIB2 and VTK, local or remote | ≈ 12 MB |
 | <img src="assets/icons/asup.ctranslate2.svg" width="28" alt=""> | [**Local models**](extensions/asup.ctranslate2/README.md) | Offline translation and commit messages | ≈ 3 to 12 MB |
 | <img src="assets/icons/asup.pdf-conversion.svg" width="28" alt=""> | [**PDF conversion**](extensions/asup.pdf-conversion/README.md) | Word and PowerPoint previews, Markdown to PDF | ≈ 24 MB |
 | <img src="assets/icons/asup.messaging.svg" width="28" alt=""> | [**Messaging**](extensions/asup.messaging/README.md) | Rooms and messages between members of your organizations | ≈ 3 MB |
