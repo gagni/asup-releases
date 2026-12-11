@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Vision engine</title>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#155e75"/>
+  <path d="M11 20v-5a4 4 0 0 1 4-4h5M44 11h5a4 4 0 0 1 4 4v5M53 44v5a4 4 0 0 1-4 4h-5M20 53h-5a4 4 0 0 1-4-4v-5" stroke="#a9dbe6" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M32 21c9 0 15.5 6 18 11-2.5 5-9 11-18 11s-15.5-6-18-11c2.5-5 9-11 18-11z" fill="#ffffff"/>
+  <path d="M32 25.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13z" fill="#155e75"/>
+  <path d="M34 28a2.5 2.5 0 1 1 0 5a2.5 2.5 0 0 1 0-5z" fill="#ffffff"/>
+</svg>
