@@ -191,6 +191,11 @@ own secrets. They are either plain text in 0600 JSON files, or in sealed stores.
 | `settings.json` | `custom_agents[].api_key` | `api_key` | |
 | `config.json` | Remote models | `api_key` | `api_key_env` |
 
+`forges.json`, `tickets.json`, `packages.json`, `registries.json`, `mail.json`, `brokers.json`,
+`observe.json`, `clusters.json`, `cluster-infra.json`, `server-groups.json` and `item-groups.json`
+are re-read when the file changes (edited by hand, by an agent or by another aSup): the views and
+later saves use the new content; a file that is not valid JSON is ignored until it is.
+
 `agent_access` in `forges.json` and `packages.json` is what lets agents use a token:
 `allowed` (the `token_get` tool may return it), `env` (also put in the agents' environment),
 `env_name` (the variable; empty = the kind's usual one, `GITLAB_TOKEN`, `HF_TOKEN`...),
