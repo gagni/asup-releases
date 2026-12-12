@@ -4,10 +4,10 @@ Version 1.0, December 2026
 
 Copyright (c) 2026 gagni (https://github.com/gagni). All rights reserved, except as granted below.
 
-> **In short** (this summary is not part of the license): aSup is free for personal use and for
-> organizations where fewer than 150 people use it. Larger organizations need a commercial license,
-> signed in writing. You may share the official packages, but not sell, modify or reverse engineer
-> them. No warranty.
+> **In short** (this summary is not part of the license): aSup is free for personal use, and for
+> organizations of fewer than 500 employees where fewer than 100 people use it. Other organizations
+> need the Licensor's written authorization (see Contact). You may share the official packages, but
+> not sell, modify or reverse engineer them. No warranty.
 
 ## 1. Definitions
 
@@ -15,9 +15,9 @@ Copyright (c) 2026 gagni (https://github.com/gagni). All rights reserved, except
   documentation, as distributed by the Licensor, updates included.
 - **Licensor**: gagni, the author of aSup.
 - **You**: the individual or the legal entity that uses the Software under this license.
-- **Organization**: a legal entity together with every entity that controls it, is controlled by
-  it, or is under common control with it. Control means owning more than half of the voting rights,
-  or having the power to direct the management.
+- **Organization**: a legal entity with its own tax registration, such as a company or an
+  association, taken on its own. Its parent company, its subsidiaries and the other entities of its
+  group are separate Organizations.
 - **User**: an individual who installs, runs or uses the Software. An individual uses the Software
   for an Organization when they use it for the Organization's purposes or on its devices, whether
   they are an employee, a contractor, an intern or a volunteer.
@@ -30,16 +30,18 @@ install and use the Software, in either of these cases:
 a. **Personal use.** You are an individual and use the Software for yourself, including for your
    own projects, your studies and your work as a self-employed person.
 
-b. **Small organizations.** You use the Software for an Organization, and fewer than 150
-   individuals (149 at most) have used the Software for that Organization during the last 30 days.
+b. **Small organizations.** You use the Software for an Organization that has fewer than 500
+   employees (499 at most), and fewer than 100 individuals (99 at most) have used the Software for
+   that Organization during the last 30 days.
 
-## 3. Organizations with 150 Users or more
+## 3. Other organizations
 
-When 150 or more individuals have used the Software for an Organization during the last 30 days,
-section 2 no longer covers that Organization: it needs a commercial license for all its Users. A
-commercial license is granted only by a written agreement signed by the Licensor and the
-Organization; an electronic signature is enough. The Organization may go on using the Software for
-30 days while it concludes that agreement.
+Section 2 does not cover an Organization that has 500 employees or more, or for which 100 or more
+individuals have used the Software during the last 30 days. Such an Organization needs the
+Licensor's written authorization for all its Users, asked for at the contact of section 12. That
+authorization is granted only by a written agreement signed by the Licensor and the Organization;
+an electronic signature is enough. An Organization that stops meeting section 2 may go on using the
+Software for 30 days while it concludes that agreement.
 
 ## 4. Conditions
 
@@ -53,7 +55,7 @@ a. sell, rent, lease or sublicense the Software, or include it in a product or s
 b. modify, decompile, disassemble or reverse engineer the Software, except where applicable law or
    a license of section 5 allows it;
 c. remove or change any license, copyright or attribution notice of the Software;
-d. arrange your use, or the use of an Organization, to avoid the limit of section 2.
+d. arrange your use, or the use of an Organization, to avoid the limits of section 2.
 
 Any use that this license does not allow needs the prior written agreement of the Licensor.
 
@@ -103,4 +105,4 @@ CONNECTION WITH THE SOFTWARE OR ITS USE.
 
 ## 12. Contact
 
-Commercial licenses and questions about this license: https://github.com/gagni/asup-releases
+Authorizations (section 3) and questions about this license: https://github.com/gagni/asup-releases
