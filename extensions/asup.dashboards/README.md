@@ -10,6 +10,8 @@
 
 </div>
 
+<p align="center"><img src="../../assets/screenshots/asup.dashboards.webp" alt="Dashboards: daily readers, platforms, genres and most read books of a reading app" width="900"></p>
+
 ## What it adds
 
 - **Dashboards view and tabs**: panels on a 24-column grid, drawn from aSup's read-only tools (servers, databases, clusters, brokers), datasets, files and HTTP.
