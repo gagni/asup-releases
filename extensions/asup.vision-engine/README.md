@@ -10,6 +10,8 @@
 
 </div>
 
+<p align="center"><img src="../../assets/screenshots/asup.vision-engine.webp" alt="Vision: the path of GET /books, from the request to the code of its handler" width="900"></p>
+
 ## What it adds
 
 - **Vision view**: analyses the folders of your workspace, on this PC or on an SSH host, and maps them: front end, back end, data and external services.
