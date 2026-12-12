@@ -12,9 +12,13 @@ from one fast window written in Rust.
 [![Latest release](https://img.shields.io/github/v/release/gagni/asup-releases?label=release&color=6d5ce8)](https://github.com/gagni/asup-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/gagni/asup-releases/total?color=6d5ce8)](https://github.com/gagni/asup-releases/releases)
 [![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20Windows%20%7C%20Android-6d5ce8)](#install)
-[![License](https://img.shields.io/badge/free-personal%20use%20and%20teams%20under%2050-6d5ce8)](LICENSE.md)
+[![License](https://img.shields.io/badge/free-personal%20use%20and%20small%20organizations-6d5ce8)](LICENSE.md)
 
 [**Download**](https://github.com/gagni/asup-releases/releases/latest) · [Install](#install) · [Features](#features) · [Comparison](#how-asup-compares) · [Add-ons](#add-ons) · [FAQ](#faq)
+
+<img src="assets/asup-demo.webp" alt="aSup running four agents at once on three projects: one asks for an approval, the others finish with their tests and changed files" width="900">
+
+<sub>Four agents on three projects, 2x speed. [Download the full demo](https://github.com/gagni/asup-releases/raw/main/assets/asup-demo.mp4) (84 s, MP4, 8 MB).</sub>
 
 </div>
 
@@ -28,6 +32,8 @@ browser, and a phone app to follow them from anywhere.
 It is written in Rust with [GPUI](https://www.gpui.rs), the GPU-accelerated UI framework of the Zed
 editor. No Electron and no web view for the interface: the window is built to stay around
 **100 MB of RAM** and close to **0% CPU when idle**, even with many agents at work.
+
+<p align="center"><img src="assets/screenshots/agents.webp" alt="aSup: a Claude Code conversation with its tests and a latency chart, next to the projects, Git and servers" width="900"></p>
 
 ## Why aSup
 
@@ -120,17 +126,22 @@ aSup without the interface: [CONFIG.md](CONFIG.md).
 
 ### 🧑‍💻 Code, files and Git
 
-- **Files**: a tree with search in names and contents, drag and drop, undo, and file comparison.
-- **Viewer and editors**: code with language intelligence, Markdown edited like a document, CSV as a
-  spreadsheet with filters and formulas, text files of several gigabytes, JSON and YAML trees,
-  images, videos and archives.
-- **Terminal and debugger**: an integrated terminal, a debugger (DAP), and VS Code extensions for
+- **Files**: a tree with search in names and contents, search and replace across the project, go to
+  file (Ctrl+P), drag and drop, undo, and file comparison you can edit.
+- **Viewer and editors**: code with language intelligence, a minimap, sticky scroll, an outline and
+  breadcrumbs; Markdown edited like a document, CSV as a spreadsheet with filters and formulas, text
+  files of several gigabytes, JSON and YAML trees, images, videos and archives.
+- **Terminal and debugger**: an integrated terminal with shell integration, a debugger (DAP) with
+  compound launches and inline values, and extensions from the VS Code Marketplace or Open VSX for
   languages, debugging, source control and tests.
-- **Git and forges**: changes, history and branches; GitLab and GitHub pipelines with their job logs,
-  merge requests, protected branches, and a search of your repositories by meaning.
+- **Git and forges**: changes, history and branches, a three-way merge editor; GitLab and GitHub
+  pipelines with their job logs, merge requests, protected branches, and a search of your
+  repositories by meaning.
 - **Tickets**: GitLab, GitHub, Linear, Notion and Trello, watched for you and handled by your agents.
 - **HTTP requests**: a Postman-style client that your agents can use too.
 - **Vision** (add-on): a map of a project's architecture (front end, back end, data, services).
+
+<p align="center"><img src="assets/screenshots/code.webp" alt="aSup: the files a turn changed, with their diff, next to the project's Git panel" width="900"></p>
 
 ### 🖥️ Machines and infrastructure
 
@@ -151,11 +162,13 @@ aSup without the interface: [CONFIG.md](CONFIG.md).
 
 - **Docs, Sheets and Slides** (add-on): Word, Excel and PowerPoint files, edited in pure Rust.
 - **PDF** (add-on): annotate, fill and create forms, sign, OCR, redact, compare, edit text and images.
-- **Images**, **Montage** (video), **Boards** (UX/UI design), **Dashboards** and **Grids** (NetCDF,
-  Zarr, GRIB) as add-ons; **Diagrams** built in.
+- **Images**, **Montage** (video), **Boards** (UX/UI design) and **Dashboards** as add-ons;
+  **Diagrams** built in.
 - **Web tabs and the agents' browser** (add-on): screenshots, console, network, performance traces and
   Lighthouse audits for your agents.
 - **Screen recording**, screenshots and a color picker.
+
+<p align="center"><img src="assets/screenshots/asup.boards.webp" alt="Boards: three mobile screens and the inspector of a selected button" width="900"></p>
 
 ### 💬 Communication and organization
 
@@ -186,8 +199,8 @@ aSup without the interface: [CONFIG.md](CONFIG.md).
 
 ## How aSup compares
 
-aSup is not trying to be a full IDE: it is the place where your agents work, with everything around
-them. Many people keep their editor next to it.
+aSup is the place where your agents work, with everything around them: a code editor that runs
+VS Code extensions, terminals, servers, databases, tickets and office files.
 
 | | **aSup** | VS Code | Cursor | Zed | Claude Code app |
 |---|---|---|---|---|---|
@@ -200,15 +213,15 @@ them. Many people keep their editor next to it.
 | Built-in agent tools for servers, databases, clusters, tickets and office files | ✅ 40+ MCP servers | 🧩 Third-party servers | 🧩 Third-party servers | 🧩 Third-party servers | 🧩 Third-party servers |
 | Servers, Kubernetes, databases, brokers and HTTP client in the window | ✅ | 🧩 Extensions | 🧩 Extensions | ❌ | ❌ |
 | Word, Excel, PowerPoint, PDF, image and video editors | ✅ Free add-ons | 🧩 Some viewers | 🧩 Some viewers | ❌ | ❌ |
-| VS Code extensions | ⚠️ Languages, debuggers, source control, tests | ✅ | ✅ Open VSX | ❌ | ❌ |
-| Code editor | ⚠️ Editor, language intelligence, debugger | ✅ Full IDE | ✅ Full IDE | ✅ Full editor | ⚠️ Built-in editor |
+| VS Code extensions | ✅ VS Code Marketplace or Open VSX, except notebooks and comment threads | ✅ | ✅ Open VSX | ❌ | ❌ |
+| Code editor | ✅ Language intelligence, debugger, merge editor, search and replace | ✅ Full IDE | ✅ Full IDE | ✅ Full editor | ⚠️ Built-in editor |
 | Platforms | Linux, Windows, Android companion | Windows, macOS, Linux | Windows, macOS, Linux | macOS, Linux, Windows | macOS, Windows, Linux (beta) |
-| Price | Free for personal use and teams under 150 people | Free, AI through Copilot plans | Free tier, Pro from $20/month | Free, paid AI plans | Included in Claude plans |
+| Price | Free for personal use, and for organizations under 500 employees with fewer than 100 users | Free, AI through Copilot plans | Free tier, Pro from $20/month | Free, paid AI plans | Included in Claude plans |
 | Source code | Closed, free binaries | Open source core (MIT) | Closed | Open source | Closed |
 
 ✅ built in · 🧩 through an extension or a third-party server · ⚠️ partial · ❌ not available.
 Compared on December 9, 2026, from each product's public documentation. These products change
-quickly: if a cell is out of date, [open an issue](https://github.com/gagni/asup-releases/issues).
+quickly: if a cell is out of date, [tell us in the discussions](https://github.com/gagni/asup-releases/discussions).
 
 ## Add-ons
 
@@ -226,7 +239,6 @@ use. Without an add-on, its feature is simply hidden.
 | <img src="assets/icons/asup.boards.svg" width="28" alt=""> | [**Boards**](extensions/asup.boards/README.md) | UX/UI design boards that agents draw and edit | ≈ 10 MB |
 | <img src="assets/icons/asup.dashboards.svg" width="28" alt=""> | [**Dashboards**](extensions/asup.dashboards/README.md) | Dashboards with alerts and probes | ≈ 22 to 32 MB |
 | <img src="assets/icons/asup.vision-engine.svg" width="28" alt=""> | [**Vision**](extensions/asup.vision-engine/README.md) | The architecture map of your projects | ≈ 10 MB |
-| <img src="assets/icons/asup.netcdf.svg" width="28" alt=""> | [**Grids**](extensions/asup.netcdf/README.md) | Gridded data: NetCDF, Zarr, GRIB2 and VTK, local or remote | ≈ 12 MB |
 | <img src="assets/icons/asup.ctranslate2.svg" width="28" alt=""> | [**Local models**](extensions/asup.ctranslate2/README.md) | Offline translation and commit messages | ≈ 3 to 12 MB |
 | <img src="assets/icons/asup.pdf-conversion.svg" width="28" alt=""> | [**PDF conversion**](extensions/asup.pdf-conversion/README.md) | Word and PowerPoint previews, Markdown to PDF | ≈ 24 MB |
 | <img src="assets/icons/asup.messaging.svg" width="28" alt=""> | [**Messaging**](extensions/asup.messaging/README.md) | Rooms and messages between members of your organizations | ≈ 3 MB |
@@ -236,8 +248,8 @@ use. Without an add-on, its feature is simply hidden.
 ## FAQ
 
 **Is aSup free?**
-Yes, for personal use and for organizations where fewer than 150 people use it. Larger
-organizations need a commercial license. See [License](#license).
+Yes, for personal use, and for organizations of fewer than 500 employees where fewer than 100
+people use it. Other organizations need the author's written authorization. See [License](#license).
 
 **Do I need an API key?**
 No. aSup drives Claude Code and Codex: sign in with your Claude plan (Pro, Max, Team or Enterprise)
@@ -271,11 +283,15 @@ The interface speaks English, French, Spanish and Italian.
 
 ## License
 
-aSup is free to use **for personal use**, and **within an organization where fewer than 150 people
-use it**. Organizations with 150 users or more need a commercial license. Full terms:
-[LICENSE.md](LICENSE.md). Third-party components keep their own licenses.
+aSup is free to use **for personal use**, and **within an organization of fewer than 500 employees
+where fewer than 100 people use it**. Other organizations (500 employees or more, or 100 users or
+more) need the author's written authorization: ask for it at the
+[license contact](LICENSE.md#12-contact). Each legal entity counts on its own: a parent company and
+its subsidiaries are counted separately. Full terms: [LICENSE.md](LICENSE.md). Third-party
+components keep their own licenses.
 
 ## Feedback
 
-Found a bug, or a cell of the comparison that is out of date? [Open an issue](https://github.com/gagni/asup-releases/issues).
+Found a bug, have a question or an idea, or a cell of the comparison is out of date? [Start a discussion](https://github.com/gagni/asup-releases/discussions):
+[how to report](CONTRIBUTING.md). Security issues: see the [security policy](SECURITY.md).
 If aSup saves you time, a ⭐ on this repository helps other people find it.
