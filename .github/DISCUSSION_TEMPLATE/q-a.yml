@@ -1,0 +1,47 @@
+title: "[Bug or question] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Security issues go through the [security policy](https://github.com/gagni/asup-releases/blob/main/SECURITY.md), not here.
+  - type: input
+    id: version
+    attributes:
+      label: aSup version
+      description: "`asup --version`, or the Updates window"
+      placeholder: "1.1.23"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Linux
+        - Windows
+        - Windows with WSL
+        - Android app
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent
+      options:
+        - Claude Code
+        - Codex
+        - Both
+        - Not related to an agent
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: journal
+    attributes:
+      label: Error journal (optional)
+      description: "The matching lines of `logs/errors.jsonl` in aSup's data folder. Remove private paths, hosts and tokens first."
+      render: text
