@@ -6,28 +6,30 @@
 
 **The native desktop for AI coding agents.**
 
-Run **Claude Code** and **Codex** side by side, across all your projects, servers and your phone,
-from one fast window written in Rust.
+Run **Claude Code**, **Codex**, **Gemini CLI**, **Copilot CLI** and a dozen other coding agents side by
+side, across all your projects, servers and your phone, from one fast window written in Rust.
 
 [![Latest release](https://img.shields.io/github/v/release/gagni/asup-releases?label=release&color=6d5ce8)](https://github.com/gagni/asup-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/gagni/asup-releases/total?color=6d5ce8)](https://github.com/gagni/asup-releases/releases)
 [![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20Windows%20%7C%20Android-6d5ce8)](#install)
 [![License](https://img.shields.io/badge/free-personal%20use%20and%20small%20organizations-6d5ce8)](LICENSE.md)
 
-[**Download**](https://github.com/gagni/asup-releases/releases/latest) · [Install](#install) · [Features](#features) · [Comparison](#how-asup-compares) · [Add-ons](#add-ons) · [FAQ](#faq)
+[**Download**](https://github.com/gagni/asup-releases/releases/latest) · [Agents](#works-with-your-agents) · [Install](#install) · [Features](#features) · [Comparison](#how-asup-compares) · [Add-ons](#add-ons) · [FAQ](#faq)
 
-<img src="assets/asup-demo.webp" alt="aSup running four agents at once on three projects: one asks for an approval, the others finish with their tests and changed files" width="900">
+<img src="assets/asup-demo.webp" alt="aSup: picking among a dozen agents, a thread on an answer closed with a summary, the cost shown before an expired context is sent, and charts, a diagram and a map drawn in an answer" width="900">
 
-<sub>Four agents on three projects, 2x speed. [Download the full demo](https://github.com/gagni/asup-releases/raw/main/assets/asup-demo.mp4) (84 s, MP4, 8 MB).</sub>
+<sub>Agents, threads, context savings and figures, sped up. [Watch the full tour](https://github.com/gagni/asup-releases/raw/main/assets/asup-demo.mp4) (2 min 19 s, MP4, silent with captions).</sub>
 
 </div>
 
 ---
 
 aSup is a desktop app built around AI agents, not around a text editor. It drives the official
-**Claude Code** and **Codex** agents with your own accounts, runs dozens of conversations at once,
-and gives them everything they need: files, terminals, Git, servers, databases, documents, a
-browser, and a phone app to follow them from anywhere.
+agents (**Claude Code**, **Codex**, Gemini CLI, Copilot CLI, Cursor, OpenCode and more) with your own
+accounts, runs dozens of conversations at once, and gives them everything they need: files,
+terminals, Git, servers, databases, documents, a browser, and a phone app to follow them from
+anywhere. Its chat is made for agent work: one card per turn with its proof, Slack-like threads on
+any answer, and a context that stays small and cheap.
 
 It is written in Rust with [GPUI](https://www.gpui.rs), the GPU-accelerated UI framework of the Zed
 editor. No Electron and no web view for the interface: the window is built to stay around
@@ -40,11 +42,13 @@ editor. No Electron and no web view for the interface: the window is built to st
 | | |
 |---|---|
 | ⚡ **Light and fast** | Native code drawn by the GPU. Nothing redraws or polls while nothing changes, and the interface never waits for the disk or the network. |
-| 🤖 **Your agents, your accounts** | Claude Code and Codex with your Claude or ChatGPT plan, or an API key. Several Claude accounts, switched automatically when one reaches its usage limit. |
+| 🤖 **Every agent, your accounts** | Claude Code and Codex with your Claude or ChatGPT plan, 11 more agents through ACP (Gemini CLI, Copilot CLI, Cursor, OpenCode...), or any model behind them (Kimi, GLM, DeepSeek, Ollama...). Switch agent in the middle of a conversation. |
+| 💬 **A chat made for agents** | One card per turn with what was done, what is left and the proof (tests, builds, CI, diffs). The agent's work folds away; charts and diagrams are drawn in the answer. |
+| 🧵 **Threads, as in Slack** | Reply in a thread on any answer: a side discussion with its own agent, brought back as a summary when you close it. The main context stays clean. |
 | 🗂️ **Dozens of conversations at once** | Tabs, split grid, workspaces, unread badges, and a notification when an agent finishes or needs you. |
 | 🧰 **Everything built in** | 40+ MCP servers ready for your agents: terminal, servers, Kubernetes, databases, Git forges, tickets, mail, documents, browser. |
 | 🌍 **Work anywhere** | Agents on SSH hosts, WSL and containers, a headless server mode, and an Android app with end-to-end encryption. |
-| 💸 **Fewer tokens spent** | The prompt cache of long conversations kept warm, a warning before an expired context is sent again, summaries to go on from a fresh context. |
+| 💸 **Fewer tokens spent** | The prompt cache of long conversations kept warm, the cost shown before an expired context is sent again, summaries that cite their sources, compact answers, and several Claude accounts rotated at the usage limit. |
 | 🔒 **Private** | No telemetry, no aSup account, no aSup cloud. Signed updates. |
 
 ```mermaid
@@ -54,16 +58,37 @@ flowchart LR
         app["aSup"]
         cc["Claude Code"]
         cx["Codex"]
+        acp["Gemini CLI · Copilot CLI<br/>Cursor · OpenCode · ...<br/>(ACP)"]
         mcp["40+ built-in<br/>MCP servers"]
         app --> cc
         app --> cx
+        app --> acp
         cc --> mcp
         cx --> mcp
+        acp --> mcp
     end
     remote["SSH hosts · WSL · containers"]
     phone -.->|end-to-end encrypted, peer-to-peer| app
     app -->|SSH| remote
 ```
+
+## Works with your agents
+
+aSup runs each agent's own program, signed in with your own account: no proxy, no reseller, no
+extra subscription. Pick the agent per conversation, and switch in the middle of one: aSup carries
+the context over (all of it, a summary, or nothing) with the cost shown before you confirm.
+
+| Agent | How aSup runs it | Sign in with |
+|---|---|---|
+| **Claude Code** | Built-in connector: approvals, plans, questions, sub-agents, usage gauges, several accounts rotated at the limit | Your Claude plan (Pro, Max, Team, Enterprise) or an API key |
+| **Codex** | Built-in connector: approvals, plans, sub-agents, usage gauges | Your ChatGPT plan or an API key |
+| **Gemini CLI, GitHub Copilot CLI, Cursor, OpenCode, Cline, Kilo, Goose, Qwen Code, Kimi Code, Mistral Vibe, Grok Build** | [Agent Client Protocol](https://agentclientprotocol.com) (ACP), installed in one click from Settings › Agents | Each agent's own account or key |
+| **Kimi, GLM, DeepSeek, MiniMax, OpenRouter, Ollama** | Claude Code pointed at another provider | An API key, or local models |
+| **OpenAI API, OpenRouter, Groq, xAI, Ollama, LM Studio** | Codex pointed at another provider | An API key, or local models |
+
+Whatever the agent, it gets aSup's 40+ MCP servers, its approvals as cards, tabs, notifications
+and the phone app. Claude Code and Codex conversations started in a terminal or in VS Code show up
+in aSup, and the other way round.
 
 ## Install
 
@@ -84,8 +109,11 @@ Run the installer again to update. aSup alone, without its add-ons: `sh -s -- --
 pipe on Linux, `install.bat -NoAddons` on Windows. The Linux installer needs `curl`, `tar`, `zstd`,
 `unzip` and `python3`.
 
-**Android**: install the `asup-mobile-*.apk` file of the [releases page](https://github.com/gagni/asup-releases/releases),
+**Android**: install the `asup-mobile-*.apk` file listed on the [latest release](https://github.com/gagni/asup-releases/releases/latest),
 then pair the phone by scanning the QR code shown by aSup.
+
+Each release holds only the files that changed; its « Every file of this version » table links the
+current file of aSup, of every add-on and of the Android app, wherever it was released.
 
 Then start `asup`. The welcome assistant installs Claude Code and Codex if they are missing and signs
 you in. Prefer a single file? The `asup-light-*` archive of the [latest release](https://github.com/gagni/asup-releases/releases/latest)
@@ -104,16 +132,15 @@ aSup without the interface: [CONFIG.md](CONFIG.md).
 
 ### 🤖 Agents and conversations
 
-- **Claude Code and Codex** in the same window, each with its model, mode and reasoning effort.
-  Switch the agent or the model in the middle of a conversation, with the cost shown before you confirm.
+- **Every agent in the same window**: Claude Code, Codex and the ACP agents (Gemini CLI, Copilot
+  CLI, Cursor, OpenCode...), each with its model, mode and reasoning effort. Switch the agent or the
+  model in the middle of a conversation, with the cost shown before you confirm.
 - **Several Claude accounts**: 5-hour and 7-day usage gauges, one-click switch, and automatic
   rotation when an account reaches its limit.
 - **Tabs, split grid and workspaces**, saved layouts, closed-tab history, unread badges and desktop
   notifications when an agent finishes or waits for an approval.
-- **Approvals as cards**, and command rules that block a command (`git push`, `rm -rf`) or ask for
-  approval, even in auto mode, wherever it hides in the line (`&&`, `$(…)`, `bash -c`, `sudo`).
-- **Fork, threads and summaries**: fork a conversation, open a side thread, or go on from a summary
-  in a fresh context.
+- **Command rules** that block a command (`git push`, `rm -rf`) or ask for approval, even in auto
+  mode, wherever it hides in the line (`&&`, `$(…)`, `bash -c`, `sudo`).
 - **Search every conversation**, Claude and Codex alike, by words or by meaning.
 - **Supervisor**: an agent that drives aSup itself, by text or voice. It reads the screen and opens
   views, tabs, files, servers and pages for you.
@@ -121,8 +148,56 @@ aSup without the interface: [CONFIG.md](CONFIG.md).
   met, and pipelines of agents.
 - **Voice**: local dictation, reading aloud and translation of any message.
 - **Skills, MCP servers and shared instructions**, for one workspace or for every agent.
-- **Usage under control**: context gauge, prompt cache timer, the cache of long unread
-  conversations kept warm, and an optimized mode that trims what every request carries.
+
+### 💬 A chat made for agent work
+
+- **One card per turn**: when the agent is done, a single card says what it did, what it decided,
+  what is left, and shows the proof: builds, tests, Git, CI pipelines and deployments as live
+  widgets, screenshots, and the changed files with their diffs.
+- **The work folds away**: tool calls, reasoning and steps fold under « Answer after N actions »
+  once the turn ends. You read the answer; the details stay one click away, with their times.
+- **Figures in the answer**: charts, Mermaid diagrams, formulas, maps, 3D views, SVG and HTML,
+  drawn natively and interactive, instead of ASCII art.
+- **Questions, plans and approvals as cards**, with the recommended choice first and one-click
+  answers, from the PC or the phone.
+- **Live band of sub-agents and background commands** above the input, messages queued while the
+  agent works, drafts kept per conversation, Ctrl+F in the thread and a jump to any date.
+
+<p align="center"><img src="assets/screenshots/figures.webp" alt="An answer with a 3D latency surface, a request flow diagram and a map of readers, drawn natively in the conversation" width="900"></p>
+
+### 🧵 Threads, as in Slack
+
+- **Reply in a thread** on any answer: a side panel with its own agent, which starts from the
+  conversation's context. The main conversation goes on working meanwhile.
+- **Close it your way**: with a summary, the whole thread, its last answer, or nothing. What comes
+  back joins your next message: no extra turn, and no side discussion piling up in the main context.
+- Threads of threads, unread dots, links (`asup://chat/thread/…`), search, and the phone app.
+- **Fork** a conversation at any answer, with a tree of its copies and favorites.
+
+<p align="center"><img src="assets/screenshots/threads.webp" alt="A thread open beside the conversation, with its menu: close with a summary, the whole thread, the last answer or nothing" width="900"></p>
+
+```mermaid
+flowchart LR
+    a["Conversation<br/>(main context)"] -->|"Reply in a thread"| t["Thread<br/>(own agent, side panel)"]
+    t -->|"Close with a summary,<br/>the whole thread,<br/>the last answer or nothing"| n["Your next message<br/>in the conversation"]
+    a --> n
+```
+
+### 💸 Context and tokens
+
+- **The prompt cache kept warm**: long Claude conversations you have not read yet, and the ones
+  whose thread is working, are read again before their one-hour cache expires. Reading a cache costs
+  about a twentieth of writing it again.
+- **No silent cache rewrite**: before a message goes to a conversation whose cache has expired,
+  aSup shows what it will cost and offers to go on from a summary in a fresh context.
+- **Summaries that cite their sources**: written by a fast model, or locally without any model.
+  The conversation's requests are numbered, and the next agent reads back any detail on demand
+  instead of carrying the whole history.
+- **Compact answers**: answers and cards written short, about a third fewer output tokens in our tests.
+- **Optimized mode**: on-demand MCP servers folded behind one tool each, so every request carries less.
+- **Gauges**: the context of each conversation, the prompt cache countdown, and each account's usage.
+
+<p align="center"><img src="assets/screenshots/context.webp" alt="Cache expired band: summarize first for about 5 thousand tokens, send as is for 420 thousand, or start from scratch" width="900"></p>
 
 ### 🧑‍💻 Code, files and Git
 
@@ -207,6 +282,7 @@ VS Code extensions, terminals, servers, databases, tickets and office files.
 | Built with | Rust, native GPU UI | Electron | Electron (VS Code fork) | Rust, native GPU UI | Electron |
 | Claude Code with your Claude plan | ✅ | 🧩 Claude Code extension | 🧩 Claude Code extension | ⚠️ In a terminal thread | ✅ |
 | Codex with your ChatGPT plan | ✅ | 🧩 Codex extension | 🧩 Codex extension | ✅ Through ACP | ❌ |
+| Gemini CLI, Copilot CLI, OpenCode and other ACP agents | ✅ 11 agents, installed in one click | 🧩 Extensions | 🧩 Extensions | ✅ Through ACP | ❌ |
 | Several Claude accounts, switched at the usage limit | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Phone app for agents running on your own machines | ✅ Claude and Codex | ⚠️ Browser, through Remote Tunnels | ⚠️ Cloud agents only | ❌ | ✅ Remote Control |
 | Agents on remote machines | ✅ SSH, WSL, containers | 🧩 SSH, WSL, containers | 🧩 SSH, WSL, containers | ✅ SSH, WSL | ✅ SSH |
@@ -251,17 +327,25 @@ use. Without an add-on, its feature is simply hidden.
 Yes, for personal use, and for organizations of fewer than 500 employees where fewer than 100
 people use it. Other organizations need the author's written authorization. See [License](#license).
 
+**Which agents does aSup support?**
+Claude Code and Codex through built-in connectors; Gemini CLI, GitHub Copilot CLI, Cursor, OpenCode,
+Cline, Kilo, Goose, Qwen Code, Kimi Code, Mistral Vibe and Grok Build through the Agent Client
+Protocol; and other models (Kimi, GLM, DeepSeek, OpenRouter, Groq, xAI, Ollama, LM Studio...) behind
+Claude Code or Codex. See [Works with your agents](#works-with-your-agents).
+
 **Do I need an API key?**
-No. aSup drives Claude Code and Codex: sign in with your Claude plan (Pro, Max, Team or Enterprise)
-or your ChatGPT plan, or use an API key if you prefer. aSup does not resell AI and takes no cut.
+No. aSup drives each agent's own program: sign in with your Claude plan (Pro, Max, Team or
+Enterprise), your ChatGPT plan or the agent's own account, or use an API key if you prefer. aSup
+does not resell AI and takes no cut.
 
 **Is my code sent to aSup?**
 No. aSup has no server and no telemetry. Your agents talk to their providers (Anthropic, OpenAI)
 exactly as they do in a terminal.
 
 **Is it a Claude Code GUI? A Cursor or VS Code alternative?**
-It is a desktop GUI for Claude Code and Codex, and much more around them. For agent-driven work it
-replaces an IDE for many tasks; for deep editing sessions, keep your editor next to it.
+It is a desktop GUI for Claude Code, Codex and the other coding agents, and much more around them.
+For agent-driven work it replaces an IDE for many tasks; for deep editing sessions, keep your editor
+next to it.
 
 **Can I keep using my conversations from the terminal or VS Code?**
 Yes. With the default profile, aSup reads the agents' own folders (`~/.claude`, `~/.codex`): a
