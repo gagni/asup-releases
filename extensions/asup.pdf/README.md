@@ -10,6 +10,8 @@
 
 </div>
 
+<p align="center"><img src="../../assets/screenshots/asup.pdf.webp" alt="PDF: an exported report with an Approved stamp and its comment" width="900"></p>
+
 ## What it adds
 
 - **A fast PDF view**: sharp pages at any zoom, search and a night mode.
