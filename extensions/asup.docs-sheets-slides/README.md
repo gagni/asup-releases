@@ -10,6 +10,8 @@
 
 </div>
 
+<p align="center"><img src="../../assets/screenshots/asup.docs-sheets-slides.webp" alt="Docs: a launch report edited in an aSup tab" width="900"></p>
+
 ## What it adds
 
 - **Docs** for documents: `.docx`, and also `.doc`, `.odt`, `.rtf`, `.html`, `.md`, `.tex` and `.txt`, with PDF export.
