@@ -10,6 +10,8 @@
 
 </div>
 
+<p align="center"><img src="../../assets/screenshots/asup.images.webp" alt="Images: a promo picture annotated with a label, an arrow and numbered badges" width="900"></p>
+
 ## What it adds
 
 - **Edit** on any image aSup shows opens it in an Images tab: crop, rotate, colors, brush, eraser, fill bucket, magic wand, marks, text, blur and a palette.
