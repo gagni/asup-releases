@@ -10,6 +10,8 @@
 
 </div>
 
+<p align="center"><img src="../../assets/screenshots/asup.boards.webp" alt="Boards: three mobile screens and the inspector of a selected button" width="900"></p>
+
 ## What it adds
 
 - **Boards view**: screens made of vector layers, components, shared styles, pictures and prototype links, with comments, versions, variants and other widths.
