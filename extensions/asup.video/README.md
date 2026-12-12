@@ -10,6 +10,8 @@
 
 </div>
 
+<p align="center"><img src="../../assets/screenshots/asup.video.webp" alt="Montage: a launch video with its subtitles and shots on the timeline" width="900"></p>
+
 ## What it adds
 
 - **Montage**: edit videos in aSup, with waveforms, thumbnails, a preview player, subtitles and texts drawn into the picture, automatic colors and sound mixing.
