@@ -47,6 +47,7 @@ editor. No Electron and no web view for the interface: the window is built to st
 | 🧵 **Threads, as in Slack** | Reply in a thread on any answer: a side discussion with its own agent, brought back as a summary when you close it. The main context stays clean. |
 | 🗂️ **Dozens of conversations at once** | Tabs, split grid, workspaces, unread badges, and a notification when an agent finishes or needs you. |
 | 🧰 **Everything built in** | 40+ MCP servers ready for your agents: terminal, servers, Kubernetes, databases, Git forges, tickets, mail, documents, browser. |
+| 🖱️ **Ask about anything** | Right-click a process, a container, a table row, a ticket, a stored file or a commit: an agent opens with what is under the pointer attached, and reaches it through aSup's MCP servers. Dashboards have the same button. |
 | 🌍 **Work anywhere** | Agents on SSH hosts, WSL and containers, a headless server mode, and an Android app with end-to-end encryption. |
 | 💸 **Fewer tokens spent** | The prompt cache of long conversations kept warm, the cost shown before an expired context is sent again, summaries that cite their sources, compact answers, and several Claude accounts rotated at the usage limit. |
 | 🔒 **Private** | No telemetry, no aSup account, no aSup cloud. Signed updates. |
@@ -147,6 +148,10 @@ aSup without the interface: [CONFIG.md](CONFIG.md).
 - **Tasks and workflows**: a prompt run every N minutes or on a cron schedule until a condition is
   met, and pipelines of agents.
 - **Voice**: local dictation, reading aloud and translation of any message.
+- **Ask from anywhere**: every right-click menu has « Ask Agent / Sup. ». A quick question opens
+  with the place, the item under the pointer and a capture attached, and the agent gets the MCP
+  server that reaches it: machine history, containers, PostgreSQL, tickets, dashboards, storage.
+  « Copy aSup reference » turns any of them into a link an agent can open.
 - **Skills, MCP servers and shared instructions**, for one workspace or for every agent.
 
 ### 💬 A chat made for agent work
@@ -292,7 +297,7 @@ VS Code extensions, terminals, servers, databases, tickets and office files.
 | VS Code extensions | ✅ VS Code Marketplace or Open VSX, except notebooks and comment threads | ✅ | ✅ Open VSX | ❌ | ❌ |
 | Code editor | ✅ Language intelligence, debugger, merge editor, search and replace | ✅ Full IDE | ✅ Full IDE | ✅ Full editor | ⚠️ Built-in editor |
 | Platforms | Linux, Windows, Android companion | Windows, macOS, Linux | Windows, macOS, Linux | macOS, Linux, Windows | macOS, Windows, Linux (beta) |
-| Price | Free for personal use, and for organizations under 500 employees with fewer than 100 users | Free, AI through Copilot plans | Free tier, Pro from $20/month | Free, paid AI plans | Included in Claude plans |
+| Price | Free for personal use, and for organizations under 200 employees | Free, AI through Copilot plans | Free tier, Pro from $20/month | Free, paid AI plans | Included in Claude plans |
 | Source code | Closed, free binaries | Open source core (MIT) | Closed | Open source | Closed |
 
 ✅ built in · 🧩 through an extension or a third-party server · ⚠️ partial · ❌ not available.
@@ -324,8 +329,8 @@ use. Without an add-on, its feature is simply hidden.
 ## FAQ
 
 **Is aSup free?**
-Yes, for personal use, and for organizations of fewer than 500 employees where fewer than 100
-people use it. Other organizations need the author's written authorization. See [License](#license).
+Yes, for personal use, and for organizations of fewer than 200 employees. Other organizations need
+the author's written authorization. See [License](#license).
 
 **Which agents does aSup support?**
 Claude Code and Codex through built-in connectors; Gemini CLI, GitHub Copilot CLI, Cursor, OpenCode,
@@ -367,12 +372,11 @@ The interface speaks English, French, Spanish and Italian.
 
 ## License
 
-aSup is free to use **for personal use**, and **within an organization of fewer than 500 employees
-where fewer than 100 people use it**. Other organizations (500 employees or more, or 100 users or
-more) need the author's written authorization: ask for it at the
-[license contact](LICENSE.md#12-contact). Each legal entity counts on its own: a parent company and
-its subsidiaries are counted separately. Full terms: [LICENSE.md](LICENSE.md). Third-party
-components keep their own licenses.
+aSup is free to use **for personal use**, and **within an organization of fewer than 200
+employees**. Other organizations (200 employees or more) need the author's written authorization:
+ask for it at the [license contact](LICENSE.md#12-contact). Each legal entity counts on its own: a
+parent company and its subsidiaries are counted separately. Full terms: [LICENSE.md](LICENSE.md).
+Third-party components keep their own licenses.
 
 ## Feedback
 
