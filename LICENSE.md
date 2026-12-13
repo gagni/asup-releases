@@ -5,9 +5,9 @@ Version 1.0, December 2026
 Copyright (c) 2026 gagni (https://github.com/gagni). All rights reserved, except as granted below.
 
 > **In short** (this summary is not part of the license): aSup is free for personal use, and for
-> organizations of fewer than 500 employees where fewer than 100 people use it. Other organizations
-> need the Licensor's written authorization (see Contact). You may share the official packages, but
-> not sell, modify or reverse engineer them. No warranty.
+> organizations of fewer than 200 employees. Other organizations need the Licensor's written
+> authorization (see Contact). You may share the official packages, but not sell, modify or reverse
+> engineer them. No warranty.
 
 ## 1. Definitions
 
@@ -30,17 +30,15 @@ install and use the Software, in either of these cases:
 a. **Personal use.** You are an individual and use the Software for yourself, including for your
    own projects, your studies and your work as a self-employed person.
 
-b. **Small organizations.** You use the Software for an Organization that has fewer than 500
-   employees (499 at most), and fewer than 100 individuals (99 at most) have used the Software for
-   that Organization during the last 30 days.
+b. **Small organizations.** You use the Software for an Organization that has fewer than 200
+   employees (199 at most).
 
 ## 3. Other organizations
 
-Section 2 does not cover an Organization that has 500 employees or more, or for which 100 or more
-individuals have used the Software during the last 30 days. Such an Organization needs the
-Licensor's written authorization for all its Users, asked for at the contact of section 12. That
-authorization is granted only by a written agreement signed by the Licensor and the Organization;
-an electronic signature is enough. An Organization that stops meeting section 2 may go on using the
+Section 2 does not cover an Organization that has 200 employees or more. Such an Organization needs
+the Licensor's written authorization for all its Users, asked for at the contact of section 12. That
+authorization is granted only by a written agreement signed by the Licensor and the Organization; an
+electronic signature is enough. An Organization that stops meeting section 2 may go on using the
 Software for 30 days while it concludes that agreement.
 
 ## 4. Conditions
