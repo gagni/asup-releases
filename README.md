@@ -16,9 +16,9 @@ side, across all your projects, servers and your phone, from one fast window wri
 
 [**Download**](https://github.com/gagni/asup-releases/releases/latest) · [Agents](#works-with-your-agents) · [Install](#install) · [Features](#features) · [Comparison](#how-asup-compares) · [Add-ons](#add-ons) · [FAQ](#faq)
 
-<img src="assets/asup-demo.webp" alt="aSup: picking among a dozen agents, a thread on an answer closed with a summary, the cost shown before an expired context is sent, and charts, a diagram and a map drawn in an answer" width="900">
+<img src="assets/asup-demo.webp" alt="aSup: picking among a dozen agents, a right click on a server process that asks an agent, which reaches the server, PostgreSQL, dashboards and tickets through MCP, charts, a diagram and a map drawn in an answer, a thread closed with a summary, and the cost shown before an expired context is sent" width="900">
 
-<sub>Agents, threads, context savings and figures, sped up. [Watch the full tour](https://github.com/gagni/asup-releases/raw/main/assets/asup-demo.mp4) (2 min 19 s, MP4, silent with captions).</sub>
+<sub>Agents, an agent asked from a right click, figures, threads and context savings, sped up. [Watch the full tour](https://github.com/gagni/asup-releases/raw/main/assets/asup-demo.mp4) (2 min 44 s, MP4, silent with captions).</sub>
 
 </div>
 
@@ -297,7 +297,7 @@ VS Code extensions, terminals, servers, databases, tickets and office files.
 | VS Code extensions | ✅ VS Code Marketplace or Open VSX, except notebooks and comment threads | ✅ | ✅ Open VSX | ❌ | ❌ |
 | Code editor | ✅ Language intelligence, debugger, merge editor, search and replace | ✅ Full IDE | ✅ Full IDE | ✅ Full editor | ⚠️ Built-in editor |
 | Platforms | Linux, Windows, Android companion | Windows, macOS, Linux | Windows, macOS, Linux | macOS, Linux, Windows | macOS, Windows, Linux (beta) |
-| Price | Free for personal use, and for organizations under 200 employees | Free, AI through Copilot plans | Free tier, Pro from $20/month | Free, paid AI plans | Included in Claude plans |
+| Price | Free for personal use, and for organizations under 100 employees, each company of a group on its own | Free, AI through Copilot plans | Free tier, Pro from $20/month | Free, paid AI plans | Included in Claude plans |
 | Source code | Closed, free binaries | Open source core (MIT) | Closed | Open source | Closed |
 
 ✅ built in · 🧩 through an extension or a third-party server · ⚠️ partial · ❌ not available.
@@ -329,8 +329,9 @@ use. Without an add-on, its feature is simply hidden.
 ## FAQ
 
 **Is aSup free?**
-Yes, for personal use, and for organizations of fewer than 200 employees. Other organizations need
-the author's written authorization. See [License](#license).
+Yes, for personal use, and for organizations of fewer than 100 employees. Each company of a group
+counts on its own, whatever the size of the group. Other organizations need the author's written
+authorization. See [License](#license).
 
 **Which agents does aSup support?**
 Claude Code and Codex through built-in connectors; Gemini CLI, GitHub Copilot CLI, Cursor, OpenCode,
@@ -372,11 +373,11 @@ The interface speaks English, French, Spanish and Italian.
 
 ## License
 
-aSup is free to use **for personal use**, and **within an organization of fewer than 200
-employees**. Other organizations (200 employees or more) need the author's written authorization:
+aSup is free to use **for personal use**, and **within an organization of fewer than 100
+employees**. Other organizations (100 employees or more) need the author's written authorization:
 ask for it at the [license contact](LICENSE.md#12-contact). Each legal entity counts on its own: a
-parent company and its subsidiaries are counted separately. Full terms: [LICENSE.md](LICENSE.md).
-Third-party components keep their own licenses.
+parent company and its subsidiaries are counted separately, whatever the size of the group. Full
+terms: [LICENSE.md](LICENSE.md). Third-party components keep their own licenses.
 
 ## Feedback
 
