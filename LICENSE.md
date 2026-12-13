@@ -5,9 +5,9 @@ Version 1.0, December 2026
 Copyright (c) 2026 gagni (https://github.com/gagni). All rights reserved, except as granted below.
 
 > **In short** (this summary is not part of the license): aSup is free for personal use, and for
-> organizations of fewer than 200 employees. Other organizations need the Licensor's written
-> authorization (see Contact). You may share the official packages, but not sell, modify or reverse
-> engineer them. No warranty.
+> organizations of fewer than 100 employees, each company of a group counted on its own. Other
+> organizations need the Licensor's written authorization (see Contact). You may share the official
+> packages, but not sell, modify or reverse engineer them. No warranty.
 
 ## 1. Definitions
 
@@ -17,7 +17,7 @@ Copyright (c) 2026 gagni (https://github.com/gagni). All rights reserved, except
 - **You**: the individual or the legal entity that uses the Software under this license.
 - **Organization**: a legal entity with its own tax registration, such as a company or an
   association, taken on its own. Its parent company, its subsidiaries and the other entities of its
-  group are separate Organizations.
+  group are separate Organizations, whatever the size of the group.
 - **User**: an individual who installs, runs or uses the Software. An individual uses the Software
   for an Organization when they use it for the Organization's purposes or on its devices, whether
   they are an employee, a contractor, an intern or a volunteer.
@@ -30,12 +30,12 @@ install and use the Software, in either of these cases:
 a. **Personal use.** You are an individual and use the Software for yourself, including for your
    own projects, your studies and your work as a self-employed person.
 
-b. **Small organizations.** You use the Software for an Organization that has fewer than 200
-   employees (199 at most).
+b. **Small organizations.** You use the Software for an Organization that has fewer than 100
+   employees (99 at most).
 
 ## 3. Other organizations
 
-Section 2 does not cover an Organization that has 200 employees or more. Such an Organization needs
+Section 2 does not cover an Organization that has 100 employees or more. Such an Organization needs
 the Licensor's written authorization for all its Users, asked for at the contact of section 12. That
 authorization is granted only by a written agreement signed by the Licensor and the Organization; an
 electronic signature is enough. An Organization that stops meeting section 2 may go on using the
