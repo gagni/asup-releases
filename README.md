@@ -18,7 +18,7 @@ side, across all your projects, servers and your phone, from one fast window wri
 
 <img src="assets/asup-demo.webp" alt="aSup: picking among a dozen agents, a right click on a server process that asks an agent, which reaches the server, PostgreSQL, dashboards and tickets through MCP, charts, a diagram and a map drawn in an answer, a thread closed with a summary, and the cost shown before an expired context is sent" width="900">
 
-<sub>Agents, an agent asked from a right click, figures, threads and context savings, sped up. [Watch the full tour](https://github.com/gagni/asup-releases/raw/main/assets/asup-demo.mp4) (2 min 44 s, MP4, silent with captions).</sub>
+<sub>The full tour (2 min 44 s, silent with captions): agents, an agent asked from a right click, figures, threads and context savings. [MP4 version](https://github.com/gagni/asup-releases/raw/main/assets/asup-demo.mp4) to pause or seek.</sub>
 
 </div>
 
