@@ -1,0 +1,27 @@
+{
+  "id": "asup.web",
+  "kind": "addon",
+  "name": "asup-web",
+  "version": "1.1.41",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.41/asup-web-linux-x86_64.asupx",
+      "sha256": "9d546ea7851258d8259fc7b56add49caa125cdf9f23c413a50424e79a10b8f82",
+      "size": 155747629,
+      "version": "1.1.41",
+      "source": "dadf00a596eca87dc06da10ddd652b440ec2d142c24aaf2be31f4cc4290acb35"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.41/asup-web-windows-x86_64.asupx",
+      "sha256": "eceb0aed3dac86beb0fb717fb80211d51a305c967f6d931ab0085c3d2a1b8240",
+      "size": 189161981,
+      "version": "1.1.41",
+      "source": "120dda7c5a50bceafeb4cf624796ed9bab7901b13470a7eeccc381779a255449"
+    }
+  ]
+}
