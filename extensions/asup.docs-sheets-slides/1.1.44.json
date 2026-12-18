@@ -1,0 +1,27 @@
+{
+  "id": "asup.docs-sheets-slides",
+  "kind": "addon",
+  "name": "asup-docs-sheets-slides",
+  "version": "1.1.44",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.44/asup-docs-sheets-slides-linux-x86_64.asupx",
+      "sha256": "6cc723e9d9000956ecae19c9653a1f20563c3c59c8d61ba6dc031ace32fcae90",
+      "size": 286869895,
+      "version": "1.1.44",
+      "source": "49b2a7a3d3618851855a6aa987066cd786c6c9eda0610f4cb9e6f045aa150e30"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.44/asup-docs-sheets-slides-windows-x86_64.asupx",
+      "sha256": "4ddd3b6d20f72680c9fc0653301698873c75a4e1fe31de390b2bffd05fd03dd7",
+      "size": 303077659,
+      "version": "1.1.44",
+      "source": "0ceee6825319e1527b7a68a51d18be7354b534ee818364a974c93027248d4ab5"
+    }
+  ]
+}
