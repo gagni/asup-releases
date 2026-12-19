@@ -74,7 +74,7 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 | Group | Keys (default) |
 |---|---|
 | Appearance | `theme` (`custom`; `auto`, `light`, `dark`), `background`, `accent`, `vscode_theme`, `vscode_icon_theme`, `chat_theme`, `ui_font`, `code_font`, `chat_font`, `*_font_size`, `language` (`fr`) |
-| Claude / Codex | `claude_model`, `claude_mode`, `claude_effort`, `codex_model`, `codex_mode`, `codex_effort`, `claude_path`, `codex_path`, `claude_args`, `codex_args`, `env`, `claude_env`, `codex_env`, `optimized_context` (false), `optional_tools` |
+| Claude / Codex | `claude_model`, `claude_mode`, `claude_effort`, `codex_model`, `codex_mode`, `codex_effort`, `claude_path`, `codex_path`, `claude_args`, `codex_args`, `env`, `claude_env`, `codex_env`, `optimized_context` (false), `agent_memory` (true: aSup's shared memory and each engine's own; false: neither), `optional_tools` |
 | Other agents | `custom_agents[]` (`id`, `name`, `base`, `provider`, `base_url`, `api_key`, `binary`, `env`, `args`, `model`, `models`, `enabled`), `disabled_agents`, `isolated_agents` |
 | Features | `disabled_features`, `enabled_features`, `disabled_widgets`, `widget_agents` |
 | aSup's MCP servers and skills | `disabled_mcp`, `mcp_targets`, `mcp_agents`, `office_agents`, `skill_choices` |
@@ -120,7 +120,7 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 | `<config>/skills/` | aSup's global skills: a Claude plugin (`.claude-plugin/plugin.json`, `skills/<name>/SKILL.md`) | Built-in skills are re-synced at start |
 | `<config>/skill-links.json` | Folders of skills linked from elsewhere | Re-read at each agent launch |
 | `<config>/agent-vars.json` | Variables given to agents: `{vars, workspaces, conversations}` | Plain values, 0600 |
-| `<config>/command-rules.json`, `compute.json`, `agent-files.json`, `autonomous.json` | Command rules, build/test instructions, agent files, autonomous mode | |
+| `<config>/command-rules.json`, `compute.json`, `agent-files.json`, `autonomous.json` | Command rules, build/test instructions, agent files (with `spec_driven`, false: the spec-driven mode, `crates/asup-core/src/spec_driven/`), autonomous mode | |
 | `<config>/off-limits/lists.json` | Files and folders the AI may never read: `{everywhere[], workspaces{space id: []}}`; a line is a path (`/srv/keys`, `~/.aws`), a path of the workspace (`./keys`) or a name at any depth (`.env`, `*.pem`) | Re-read when it changes; unreadable, no agent starts; agents cannot write in this folder. See `crates/asup-core/src/off_limits/README.md` |
 | `<data>/session.json`, `past-sessions.json`, `tab-history.json`, `layout.json`, `spaces-session.json` | Open tabs and layout | Rewritten on every tab change by the writer thread (`asup_core::persist`, latest state only), which also encodes all but `past-sessions.json`; 0600 |
 | `<state>/reprise.json`, `unread.json`, `relaunch.json` | Resume list, unread marks | |
