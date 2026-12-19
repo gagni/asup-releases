@@ -46,7 +46,8 @@ A key names a file of `<config>`; `data:` puts it in `<data>`, `shared:` in the 
 folder; a key ending with `/` is a folder (relative path to text). Each file is written whole:
 export first (Settings › Exporter) and edit that, rather than writing a partial file. A
 bundle without `asup_export` is taken as a whole `settings.json`. Imported `custom_agents`
-without an `api_key` keep the key they have on this PC.
+without an `api_key` keep the key they have on this PC. Files off limits to the AI here stay so:
+the imported lists are added to them.
 
 Only these files are imported (other keys are ignored), by part:
 
@@ -54,7 +55,7 @@ Only these files are imported (other keys are ignored), by part:
 |---|---|
 | Interface | `settings.json`, `thread-view.json`, `server-settings.json`, `file_pins.json`, `item_pins.json`, `item_hidden.json`, `item_order.json`, `screen-record.json`, `extensions.json`, `vscode-extensions.json`, `i18n/`, `shared:runtimes.json`, `shared:setup.json` |
 | Profile | `profile.json` |
-| AI | `mcp.json`, `command-rules.json`, `agent-files.json`, `compute.json`, `conversation-tools.json`, `instructions.md`, `quick-prompts.json`, `vscode-lm.json`, `prices.json`, the video editor's engines file, `skills/` |
+| AI | `mcp.json`, `command-rules.json`, `off-limits/lists.json`, `agent-files.json`, `compute.json`, `conversation-tools.json`, `instructions.md`, `quick-prompts.json`, `vscode-lm.json`, `prices.json`, the video editor's engines file, `skills/` |
 | Projects | `config.json`, `spaces.json`, `conversation-groups.json`, `descriptions.json`, `notes.json`, `thread-notes.json`, `autonomous.json`, `vision.json`, `vscode-auto-tasks.json`, `group-memory/`, `workspace-templates/`, `data:layout.json` |
 | Machines | `hosts.json`, `ssh-key.json`, `machines.json`, `ports.json`, `shared:queue.json`, `servers.json`, `server-groups.json`, `clusters.json`, `profiler.json`, `broker-templates.json`, `data:http/collections/`, `data:http/globals.json` |
 | Tasks | `tasks.json`, `managers.json`, `alerts.json` |
@@ -102,7 +103,7 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 | `<config>/profile.json` | The user's profile (name, email) | 0600 |
 | shared `setup.json` | `{"shown": bool}`: welcome assistant already offered | |
 | shared `runtimes.json` | `{python_auto, node_auto, git_auto, share_path}`, all true | See INSTALL.md section 7 |
-| shared `app-update.json` | Update mode `Off` / `Notify` / `Download` | |
+| shared `app-update.json` | Update mode `Off` / `Notify` / `Download`; `check_minutes` between automatic checks of everything (default 120) | |
 | shared `queue.json` | Build and test queue: limits, `machines{}`, cleaning, timeout | Re-read when it changes |
 | `<config>/extensions.json` | `{installed[], disabled[], trusted[]}` add-on ids for this profile | See INSTALL.md section 5 |
 | `<config>/vision.json` | Project vision choices | |
@@ -120,7 +121,8 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 | `<config>/skill-links.json` | Folders of skills linked from elsewhere | Re-read at each agent launch |
 | `<config>/agent-vars.json` | Variables given to agents: `{vars, workspaces, conversations}` | Plain values, 0600 |
 | `<config>/command-rules.json`, `compute.json`, `agent-files.json`, `autonomous.json` | Command rules, build/test instructions, agent files, autonomous mode | |
-| `<data>/session.json`, `past-sessions.json`, `tab-history.json`, `layout.json`, `spaces-session.json` | Open tabs and layout | Rewritten on every tab change |
+| `<config>/off-limits/lists.json` | Files and folders the AI may never read: `{everywhere[], workspaces{space id: []}}`; a line is a path (`/srv/keys`, `~/.aws`), a path of the workspace (`./keys`) or a name at any depth (`.env`, `*.pem`) | Re-read when it changes; unreadable, no agent starts; agents cannot write in this folder. See `crates/asup-core/src/off_limits/README.md` |
+| `<data>/session.json`, `past-sessions.json`, `tab-history.json`, `layout.json`, `spaces-session.json` | Open tabs and layout | Rewritten on every tab change by the writer thread (`asup_core::persist`, latest state only), which also encodes all but `past-sessions.json`; 0600 |
 | `<state>/reprise.json`, `unread.json`, `relaunch.json` | Resume list, unread marks | |
 
 `asup --client HOST` keeps its own window files with a `-HOST` suffix (`session-HOST.json`).
