@@ -242,7 +242,7 @@ flowchart LR
 
 - **Docs, Sheets and Slides** (add-on): Word, Excel and PowerPoint files, edited in pure Rust.
 - **PDF** (add-on): annotate, fill and create forms, sign, OCR, redact, compare, edit text and images.
-- **Images**, **Montage** (video), **Boards** (UX/UI design) and **Dashboards** as add-ons;
+- **Images**, **Video** (editing), **Boards** (UX/UI design) and **Dashboards** as add-ons;
   **Diagrams** built in.
 - **Web tabs and the agents' browser** (add-on): screenshots, console, network, performance traces and
   Lighthouse audits for your agents.
@@ -316,7 +316,7 @@ use. Without an add-on, its feature is simply hidden.
 | <img src="assets/icons/asup.docs-sheets-slides.svg" width="28" alt=""> | [**Docs, Sheets and Slides**](extensions/asup.docs-sheets-slides/README.md) | Word, Excel and PowerPoint editors in pure Rust, with agent tools | ≈ 290 to 300 MB |
 | <img src="assets/icons/asup.pdf.svg" width="28" alt=""> | [**PDF**](extensions/asup.pdf/README.md) | PDF viewer and editor: annotate, fill, sign, OCR, redact, compare | ≈ 9 MB |
 | <img src="assets/icons/asup.images.svg" width="28" alt=""> | [**Images**](extensions/asup.images/README.md) | A Paint-like image editor, for you and your agents | ≈ 20 to 30 MB |
-| <img src="assets/icons/asup.video.svg" width="28" alt=""> | [**Video**](extensions/asup.video/README.md) | The Montage video editor and conversions (MP4, WebM, GIF, MP3...) | ≈ 17 MB |
+| <img src="assets/icons/asup.video.svg" width="28" alt=""> | [**Video**](extensions/asup.video/README.md) | The Video editor and conversions (MP4, WebM, GIF, MP3...) | ≈ 17 MB |
 | <img src="assets/icons/asup.boards.svg" width="28" alt=""> | [**Boards**](extensions/asup.boards/README.md) | UX/UI design boards that agents draw and edit | ≈ 10 MB |
 | <img src="assets/icons/asup.dashboards.svg" width="28" alt=""> | [**Dashboards**](extensions/asup.dashboards/README.md) | Dashboards with alerts and probes | ≈ 22 to 32 MB |
 | <img src="assets/icons/asup.vision-engine.svg" width="28" alt=""> | [**Vision**](extensions/asup.vision-engine/README.md) | The architecture map of your projects | ≈ 10 MB |
