@@ -4,17 +4,17 @@
 
 # Video
 
-**The video engine of aSup: the Montage editor, conversions, and video tools for your agents.**
+**The video engine of aSup: the Video editor, conversions, and video tools for your agents.**
 
 `asup.video` · Linux and Windows (x86_64) · ≈ 17 MB · an add-on of [aSup](../../README.md)
 
 </div>
 
-<p align="center"><img src="../../assets/screenshots/asup.video.webp" alt="Montage: a launch video with its subtitles and shots on the timeline" width="900"></p>
+<p align="center"><img src="../../assets/screenshots/asup.video.webp" alt="Video: a launch video with its subtitles and shots on the timeline" width="900"></p>
 
 ## What it adds
 
-- **Montage**: edit videos in aSup, with waveforms, thumbnails, a preview player, subtitles and texts drawn into the picture, automatic colors and sound mixing.
+- **Video editor**: edit videos in aSup, with waveforms, thumbnails, a preview player, subtitles and texts drawn into the picture, automatic colors and sound mixing.
 - **Reads every common format**, AV1 included, and turns phone videos upright.
 - **Renders and converts** to MP4, WebM (AV1), GIF, MP3, M4A, Opus, FLAC or WAV, faster than real time, also from **Convert…** in the Files tree.
 - **Screen recording.**
