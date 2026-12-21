@@ -1,0 +1,27 @@
+{
+  "id": "asup.video",
+  "kind": "addon",
+  "name": "asup-video",
+  "version": "1.1.83",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.83/asup-video-linux-x86_64.asupx",
+      "sha256": "95dc156ab9b17c203c70dad1617e9128cec8ea924ce2703507d1fae0559cb2fc",
+      "size": 31887734,
+      "version": "1.1.83",
+      "source": "8adea0b2e0ae49462690f6c7279806ee0ac13aec1a3c222d583a35ff74cce906"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.83/asup-video-windows-x86_64.asupx",
+      "sha256": "c834244204402eb50d38937857b5a63c49e8bc4bcf1cbafc7f05e58b236d0cc6",
+      "size": 31584556,
+      "version": "1.1.83",
+      "source": "81e8a6ce00254c803c3bf1002d7b17c11afae8693a646b5ce490543c624aa1c9"
+    }
+  ]
+}
