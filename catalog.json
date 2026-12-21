@@ -25,6 +25,33 @@
       ]
     },
     {
+      "id": "asup.video",
+      "kind": "addon",
+      "name": "asup-video",
+      "version": "1.1.83",
+      "notes": "",
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.83/asup-video-linux-x86_64.asupx",
+          "sha256": "95dc156ab9b17c203c70dad1617e9128cec8ea924ce2703507d1fae0559cb2fc",
+          "size": 31887734,
+          "version": "1.1.83",
+          "source": "8adea0b2e0ae49462690f6c7279806ee0ac13aec1a3c222d583a35ff74cce906"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.83/asup-video-windows-x86_64.asupx",
+          "sha256": "c834244204402eb50d38937857b5a63c49e8bc4bcf1cbafc7f05e58b236d0cc6",
+          "size": 31584556,
+          "version": "1.1.83",
+          "source": "81e8a6ce00254c803c3bf1002d7b17c11afae8693a646b5ce490543c624aa1c9"
+        }
+      ]
+    },
+    {
       "id": "asup.boards",
       "kind": "addon",
       "name": "asup-boards",
@@ -210,33 +237,6 @@
           "size": 189164432,
           "version": "1.1.54",
           "source": "2d9daa8c16bdd16e4e25ca31ecef288fd3e68012dd28eb0c63bef1b637a9680f"
-        }
-      ]
-    },
-    {
-      "id": "asup.video",
-      "kind": "addon",
-      "name": "asup-video",
-      "version": "1.1.53",
-      "notes": "",
-      "assets": [
-        {
-          "os": "linux",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.53/asup-video-linux-x86_64.asupx",
-          "sha256": "9dc8d589acc42d86f91541e6ec1ea3d12e3c7fadd716aaab75b3ad0cb8f3f741",
-          "size": 17443473,
-          "version": "1.1.53",
-          "source": "245b5f5b1a685b13a8679c9e5f05ac392e995c9b0b7e47aa025f6d7dc7b8a3d9"
-        },
-        {
-          "os": "windows",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.53/asup-video-windows-x86_64.asupx",
-          "sha256": "8e48646610caf5ddc149e1e1565c2c073ffb05cec722fa006226bc9286387631",
-          "size": 17182566,
-          "version": "1.1.53",
-          "source": "565313875131a937ad77fb75e8973e44986d2c921123627c8d8dad3e1bb688f8"
         }
       ]
     },
