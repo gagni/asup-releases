@@ -1,0 +1,27 @@
+{
+  "id": "asup.netcdf",
+  "kind": "addon",
+  "name": "Grids (NetCDF, Zarr, GRIB, GeoTIFF, Shapefile, GeoJSON, KML, GPX, GeoPackage, ArcGIS)",
+  "version": "1.1.88",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.88/asup-netcdf-linux-x86_64.asupx",
+      "sha256": "6665c566e1c369fe1a91db28b7094e30f84dc291dd9e42ba5b0e96d203999924",
+      "size": 11399219,
+      "version": "1.1.88",
+      "source": "13b19f0c4ec7859c70bae4c0acd216365890ca47a8c6a0b78bb9ff8504a2a5a6"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.88/asup-netcdf-windows-x86_64.asupx",
+      "sha256": "614521e9f9766d7b966e3f05a544f4569e4a0e09f4fd47e1c4425c2474757b40",
+      "size": 12086705,
+      "version": "1.1.88",
+      "source": "ed3f2965e8e1b8bf2e70b3fbe22f22fff512cab443e635a1464f44df7f7493e6"
+    }
+  ]
+}
