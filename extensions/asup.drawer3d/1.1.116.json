@@ -1,0 +1,27 @@
+{
+  "id": "asup.drawer3d",
+  "kind": "addon",
+  "name": "drawer3d",
+  "version": "1.1.116",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.116/drawer3d-linux-x86_64.asupx",
+      "sha256": "e3761a5078f165c845e6b89276c4576091c157422b79267f1a122beb9132bd12",
+      "size": 3952763,
+      "version": "1.1.116",
+      "source": "1059a77ee16458bb5db33a00c5de6340ec1b3f55d51e5816c575aa3bf48b008d"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.116/drawer3d-windows-x86_64.asupx",
+      "sha256": "c90316b3c0b3758fe3ca621cd49d16a1f950f1f0f0ab244f1f0692372d6bc804",
+      "size": 4156253,
+      "version": "1.1.116",
+      "source": "1c254b3c27cd273f220e4107721e91b9abc34fbeb27d0be61fe25395bd4c99e9"
+    }
+  ]
+}
