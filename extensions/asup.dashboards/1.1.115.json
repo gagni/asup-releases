@@ -1,0 +1,27 @@
+{
+  "id": "asup.dashboards",
+  "kind": "addon",
+  "name": "asup-dashboards",
+  "version": "1.1.115",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.115/asup-dashboards-linux-x86_64.asupx",
+      "sha256": "1f9448fc661fb2fee0b1f2dc398b55cbea157f531fe2617cd027fdb7b43e8238",
+      "size": 34850748,
+      "version": "1.1.115",
+      "source": "6fd7dfa45b95daef4ca4b4a64d98503b739125de2b72e087d9d3b86551a33c2a"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.115/asup-dashboards-windows-x86_64.asupx",
+      "sha256": "851545e9ca1622a227d9e775a3e53bf564573e0c37edbd5679e4d4366c7c68c7",
+      "size": 24478811,
+      "version": "1.1.115",
+      "source": "a0472d81b70d51a1446b1a281dd6eb577571647ebad65dcceef042c4f6070eae"
+    }
+  ]
+}
