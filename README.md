@@ -318,6 +318,7 @@ use. Without an add-on, its feature is simply hidden.
 | <img src="assets/icons/asup.images.svg" width="28" alt=""> | [**Images**](extensions/asup.images/README.md) | A Paint-like image editor, for you and your agents | ≈ 20 to 30 MB |
 | <img src="assets/icons/asup.video.svg" width="28" alt=""> | [**Video**](extensions/asup.video/README.md) | The Video editor and conversions (MP4, WebM, ProRes, GIF, MP3...) | ≈ 35 MB |
 | <img src="assets/icons/asup.boards.svg" width="28" alt=""> | [**Boards**](extensions/asup.boards/README.md) | UX/UI design boards that agents draw and edit | ≈ 10 MB |
+| <img src="assets/icons/asup.drawer3d.svg" width="28" alt=""> | [**drawer3d**](extensions/asup.drawer3d/README.md) | A 3D modeler for agents: parts, scenes and textures by code, checked and exported | ≈ 4 MB |
 | <img src="assets/icons/asup.dashboards.svg" width="28" alt=""> | [**Dashboards**](extensions/asup.dashboards/README.md) | Dashboards with alerts and probes | ≈ 22 to 32 MB |
 | <img src="assets/icons/asup.vision-engine.svg" width="28" alt=""> | [**Vision**](extensions/asup.vision-engine/README.md) | The architecture map of your projects | ≈ 10 MB |
 | <img src="assets/icons/asup.ctranslate2.svg" width="28" alt=""> | [**Local models**](extensions/asup.ctranslate2/README.md) | Offline translation and commit messages | ≈ 3 to 12 MB |
