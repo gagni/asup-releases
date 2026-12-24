@@ -1,0 +1,23 @@
+{
+  "id": "asup",
+  "kind": "app",
+  "name": "aSup",
+  "version": "1.1.121",
+  "notes": "aSup 1.1.121 for Linux and Windows (x86_64).\n\n- **Update:** aSup offers it in its status bar, or run the install command again.\n- **New install:** one command, see [Install](https://github.com/gagni/asup-releases#install).\n- **Check:** every file is listed with its size and SHA-256 in the signed `catalog.json`.\n\n[Features](https://github.com/gagni/asup-releases#features) · [Questions and bug reports](https://github.com/gagni/asup-releases/discussions) · [Security policy](https://github.com/gagni/asup-releases/security/policy)",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.121/asup-light-1.1.121-linux-x86_64.tar.zst",
+      "sha256": "e341be2c2c15121a4bca09265c22509a96f5ea53cbe86f04b37056d4d43cdcc3",
+      "size": 244987339
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.121/asup-light-1.1.121-windows-x86_64.zip",
+      "sha256": "ac4004851889851eb42681a6c1fe89d24f9ac2204a77b834afd00d3e444e03ee",
+      "size": 251039684
+    }
+  ]
+}
