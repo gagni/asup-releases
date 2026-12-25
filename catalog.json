@@ -25,6 +25,33 @@
       ]
     },
     {
+      "id": "asup.drawer3d",
+      "kind": "addon",
+      "name": "drawer3d",
+      "version": "1.1.135",
+      "notes": "",
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.135/drawer3d-linux-x86_64.asupx",
+          "sha256": "e5763ee99f2dd3b123f53d6d7ddc7d9228408476e83403347721736901b879c9",
+          "size": 6527268,
+          "version": "1.1.135",
+          "source": "e484548dcd07db21115a2b2f44dbf8ff380129056e9e3c1f132003df3a37db72"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.135/drawer3d-windows-x86_64.asupx",
+          "sha256": "86a29cf96aa4766db3d71651d99e149eb7553f5e10b57edbeabe997e1d2602d8",
+          "size": 6992104,
+          "version": "1.1.135",
+          "source": "aa65806162c2ea1467f5a42e0803ed2ea69ec47e1a73c3b2ada23ed220cb1471"
+        }
+      ]
+    },
+    {
       "id": "asup.dashboards",
       "kind": "addon",
       "name": "asup-dashboards",
@@ -75,33 +102,6 @@
           "size": 26157786,
           "version": "1.1.134",
           "source": "17001a390e92ec619dc17158cac58724c5f0bf4ad0827934c86959dd7947143e"
-        }
-      ]
-    },
-    {
-      "id": "asup.drawer3d",
-      "kind": "addon",
-      "name": "drawer3d",
-      "version": "1.1.131",
-      "notes": "",
-      "assets": [
-        {
-          "os": "linux",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.131/drawer3d-linux-x86_64.asupx",
-          "sha256": "114ebb203856e6d2518dd5afdcfec8737ded1a7bc2ed2b848e419f1b1acadfa7",
-          "size": 5578724,
-          "version": "1.1.131",
-          "source": "c6ac076a275627b3b42733f77d9f9a1164f8852a2ea6d75f66183a0e2c878ecc"
-        },
-        {
-          "os": "windows",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.131/drawer3d-windows-x86_64.asupx",
-          "sha256": "d93bb21bf42245e433b0a6ae3c856896266ebf15b57501226925b3b2c9d3ff5e",
-          "size": 5950026,
-          "version": "1.1.131",
-          "source": "54789cbd3e83374a9115420b5f4b42de61636e96169ffbb461d2947e69397b04"
         }
       ]
     },
