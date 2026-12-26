@@ -185,7 +185,7 @@ own secrets. They are either plain text in 0600 JSON files, or in sealed stores.
 |---|---|---|---|
 | `forges.json` | GitLab / GitHub: `{accounts:[{id, name, kind: "gitlab" \| "github", url, token, enabled, agent_access:{allowed, env, env_name}}]}` | `token` | `token_env` |
 | `packages.json` | npm, PyPI, Cargo, Hugging Face (`HF_TOKEN`): `username`, `password`, `agent_access` | `password` | `password_env` |
-| `tickets.json` | GitLab, GitHub, Trello, Notion, Linear boards: `{accounts:[{id, name, kind, token, key, user, api, boards, enabled}]}` (`api`: API address, empty = the tool's own) | `token`, `key` | `token_env` |
+| `tickets.json` | GitLab, GitHub, Trello, Notion, Linear, Tasks boards: `{accounts:[{id, name, kind, token, key, user, api, boards, enabled}]}` (`api`: API address, empty = the tool's own; `"kind": "tasks"`: the app's address, required) | `token`, `key` | `token_env` |
 | `<data>/local-tickets.sqlite` | Local tickets of aSup (source « aSup »), no secret | | |
 | `registries.json` | Container registries | `password` | `password_env` |
 | `mail.json` | Mail accounts: `{accounts:[{id, name, email, kind, protocol, incoming, outgoing, smtp_password, ...}], default}` | `smtp_password` | |
