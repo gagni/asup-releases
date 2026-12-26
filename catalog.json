@@ -25,6 +25,33 @@
       ]
     },
     {
+      "id": "asup.web",
+      "kind": "addon",
+      "name": "asup-web",
+      "version": "1.1.142",
+      "notes": "",
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.142/asup-web-linux-x86_64.asupx",
+          "sha256": "a1d4bd634f3fece81124b61923f9c7715e813beb612c4c1e879ebfd130bec9c6",
+          "size": 155750586,
+          "version": "1.1.142",
+          "source": "cc1557a8455e8a2be6ab6dac64c66b20dba1691a82e0619ac8646b488529aea5"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.142/asup-web-windows-x86_64.asupx",
+          "sha256": "aa1ebaaf7d9453f9395bae4620b857f12915f3cce985d79b4148f456e7f70b52",
+          "size": 189169002,
+          "version": "1.1.142",
+          "source": "5e86872c991e4e2c00849c530ccbdc1ccab561caaf0de7948b55f36035dd0463"
+        }
+      ]
+    },
+    {
       "id": "asup.dashboards",
       "kind": "addon",
       "name": "asup-dashboards",
@@ -291,33 +318,6 @@
           "size": 10094077,
           "version": "1.1.57",
           "source": "ad85c65a0d151c455fd0bad9cf21e5dffa8e9d665ebbe0672416ea7fec893146"
-        }
-      ]
-    },
-    {
-      "id": "asup.web",
-      "kind": "addon",
-      "name": "asup-web",
-      "version": "1.1.54",
-      "notes": "",
-      "assets": [
-        {
-          "os": "linux",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.54/asup-web-linux-x86_64.asupx",
-          "sha256": "50fa3e6ed2a3b7c544de99d3f65487d0c054f43969a7a56a06fb9783efd34cdd",
-          "size": 155752582,
-          "version": "1.1.54",
-          "source": "fccafb4056d2534c8af9254af40e46ec89a5f4547d99f9d5c2da04f10cb6144d"
-        },
-        {
-          "os": "windows",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.54/asup-web-windows-x86_64.asupx",
-          "sha256": "e7370f4eb6d3ad079a50759d7d8521962de1c35af0660ea8f29cde13b262c96e",
-          "size": 189164432,
-          "version": "1.1.54",
-          "source": "2d9daa8c16bdd16e4e25ca31ecef288fd3e68012dd28eb0c63bef1b637a9680f"
         }
       ]
     },
