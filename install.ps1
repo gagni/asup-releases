@@ -27,6 +27,11 @@ try {
                 tar -xf $zip -C $work
                 if ($LASTEXITCODE) { throw "cannot unpack $zip" }
                 $exe = Get-ChildItem $work -Recurse -Filter asup.exe | Select-Object -First 1
+                # A running program (a window, the Office pane's service) can be renamed, not overwritten.
+                if (Test-Path "$Dir\asup.exe") {
+                    Remove-Item -Force "$Dir\asup.exe.old" -ErrorAction SilentlyContinue
+                    Rename-Item "$Dir\asup.exe" asup.exe.old
+                }
                 Copy-Item -Force $exe.FullName "$Dir\asup.exe"
             } elseif (-not $NoAddons) {
                 Write-Host "add-on $($c.id) $version"
