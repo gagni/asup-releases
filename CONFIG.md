@@ -131,6 +131,8 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 
 | File | Content | Secrets |
 |---|---|---|
+| `<config>/place.json` | The machine aSup opens on (« Lieu de travail »): `{kind: this_pc}`, `{kind: host, name}` or `{kind: device, id, name}`; absent: this PC | Shared by every profile |
+| `<state>/interface/` | On a machine whose aSup shows elsewhere: `aSup.sock`, `aSup.lock`, `serve.log`, `files/` (sent from the PC that shows it, kept 30 days) | |
 | `<config>/hosts.json` | `{hosts:[{name, target}], auto_connect[], hidden[], ssh_configs[], in_projects[]}`; hosts of `~/.ssh/config` are read too | |
 | `<config>/host-secrets.json` | `{host: password}` for SSH passwords to remember | Plain, 0600 |
 | `<config>/servers.json`, `server-groups.json` | Monitoring preferences, server groups | |
