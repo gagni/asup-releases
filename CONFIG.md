@@ -131,11 +131,11 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 
 | File | Content | Secrets |
 |---|---|---|
-| `<config>/place.json` | The machine aSup opens on (« Lieu de travail »): `{kind: this_pc}`, `{kind: host, name}` or `{kind: device, id, name}`; absent: this PC | Shared by every profile |
+| `<config>/place.json` | Where aSup opens (« Lieu de travail »): `{kind: this_pc}`, `{kind: host, name}`, `{kind: device, id, name}`, or `{kind: ask, last}` to ask at each launch; absent: asks once a machine is set up, else this PC | Shared by every profile |
 | `<state>/interface/` | On a machine whose aSup shows elsewhere: `aSup.sock`, `aSup.lock`, `serve.log`, `files/` (sent from the PC that shows it, kept 30 days) | |
 | `<config>/hosts.json` | `{hosts:[{name, target}], auto_connect[], hidden[], ssh_configs[], in_projects[]}`; hosts of `~/.ssh/config` are read too | |
 | `<config>/host-secrets.json` | `{host: password}` for SSH passwords to remember | Plain, 0600 |
-| `<config>/servers.json`, `server-groups.json` | Monitoring preferences, server groups | |
+| `<config>/servers.json`, `server-groups.json` | Monitoring preferences, the hosts whose aSup server (`serve`) or whole aSup (`interface`, « Lieu de travail ») is kept running, server groups | |
 | `<config>/machines.json`, `machine-tokens.json` | Work machines and the agent tokens copied to them | Plain, 0600 |
 | `<config>/volumes.json` | Storage: `{volumes:[{id, name, type, ...}]}`, `type` = `s3` (`endpoint`, `region`, `bucket`, `access_key`, `secret_key`), `ssh` (`host`, `root`, `user`, `port`, `key`, `password`), `ftp`, `webdav`, `microsoft` | Plain keys and passwords, 0600 |
 | `<config>/datastores.json` | Databases: `{connections:[{name, kind, machine, host, port, user, password, database, read_only (true), options{}}]}`, `kind` = `postgres`, `starrocks`, `mysql`, `redis`, `mongo`, `elastic`, `cassandra`, `leveldb`, `sqlite` | Plain `password`, 0600 |
