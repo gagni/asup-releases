@@ -1,0 +1,27 @@
+{
+  "id": "asup.images",
+  "kind": "addon",
+  "name": "asup-images",
+  "version": "1.1.162",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.162/asup-images-linux-x86_64.asupx",
+      "sha256": "fbe425e90832f72637b1c560a3fb423f3cb24baa5958a6b1a13030d8159c718e",
+      "size": 34322189,
+      "version": "1.1.162",
+      "source": "e01185afc141e60bd94f3d9106ab8f4f50fb0313a0438695fbe30521060bd696"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.162/asup-images-windows-x86_64.asupx",
+      "sha256": "ba1c495dc97a586f27a29d38936b2a105b9d0aa165c6c3c87012689c39117745",
+      "size": 26159318,
+      "version": "1.1.162",
+      "source": "d0e250ab6df67d6261fad26a6a827a6849ece4281b34039abfe758a96859eddb"
+    }
+  ]
+}
