@@ -93,8 +93,6 @@ Copy-Item "$env:TEMP\asup-light-<version>-windows-x86_64\asup.exe" "$dest\asup.e
 | `asup --home DIR` | Uses `DIR/{config,data,state,cache}` for everything (sets `ASUP_HOME`). |
 | `asup --incognito` | Throwaway home, deleted at exit. |
 | `asup --client HOST` | Window of a remote aSup (`user@host[:port]`). |
-| `asup --interface [HOST]` | This PC is only the screen of HOST's aSup, with HOST's settings, accounts and workspaces. Without HOST, asks which machine. HOST needs no screen; aSup is installed there in one click. |
-| `asup --here` | aSup on this PC, whatever the « Lieu de travail » set. |
 | `asup --server [--password] [--relay URL]` | Headless remote server, no window. |
 | `asup pdf|boards|montage|image [PATH]` | A standalone program window. |
 | `asup queue build|test|status`, `asup ci status|wait|log` | Build queue and CI from a shell. |
