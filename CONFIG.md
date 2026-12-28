@@ -243,6 +243,9 @@ password and under the recovery key), `manifest` and `blobs/` (AES-256-GCM).
   window process ends it erases the open copy; the link then leads nowhere and writes through it
   fail. Processes that outlive aSup (folder syncs, build queue, `asup --server`) read no
   configuration while it is locked.
+- An aSup that shows on other PCs (« Lieu de travail ») asks the password of each one that connects, as soon as
+  `lock.json` is there, and seals the folder at its next start. After a restart of the machine it waits for that
+  password: its agents do not start before.
 - Enabling applies at the next start; disabling gives back a plain folder when aSup closes.
 - Editing files without aSup running: start aSup (the folder is open), edit, then quit.
 - `<data>` and `<state>` are not sealed (sealed stores above keep their key beside them).
