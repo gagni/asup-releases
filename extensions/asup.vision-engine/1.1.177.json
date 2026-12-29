@@ -1,0 +1,27 @@
+{
+  "id": "asup.vision-engine",
+  "kind": "addon",
+  "name": "asup-vision-engine",
+  "version": "1.1.177",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.177/asup-vision-engine-linux-x86_64.asupx",
+      "sha256": "4c3cc65edc4987bc0bc18fc0a25150e2e230f4c112210bdb0e8f09b25918e2a7",
+      "size": 10125175,
+      "version": "1.1.177",
+      "source": "fbdefad5f05b323fab8e46d16ceedf1cbe1303740725354e269c314b383e432a"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.177/asup-vision-engine-windows-x86_64.asupx",
+      "sha256": "aa6bd60a06b163d7eb0dd931cfbd11fee76fd28bc97fec698514d12e892d44af",
+      "size": 10806613,
+      "version": "1.1.177",
+      "source": "873cb5cc1cff3992a9bba8b16986aba6fcca3dc88adb95784e78a6980f4c291b"
+    }
+  ]
+}
