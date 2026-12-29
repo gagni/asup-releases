@@ -101,7 +101,7 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 | `<config>/server-settings.json` | `{ "<host>": "display" \| "all" \| "agents" }`: which settings a served workspace takes from the remote aSup | Read on each use |
 | shared `profiles.json` | `{active, profiles:[{id, name}], startup}` | `ASUP_PROFILE` overrides `active` |
 | `<config>/profile.json` | The user's profile (name, email) | 0600 |
-| shared `setup.json` | `{"shown": bool}`: welcome assistant already offered | |
+| shared `setup.json` | `{"shown": bool, "prepared": bool}`: welcome assistant finished or closed (`false`: it opens by itself; no file: never); `prepared`: the PC that installed aSup here asked what it starts with | Written at the first launch |
 | shared `runtimes.json` | `{python_auto, node_auto, git_auto, share_path}`, all true | See INSTALL.md section 7 |
 | shared `app-update.json` | Update mode `Off` / `Notify` / `Download`; `check_minutes` between automatic checks of everything (default 120) | |
 | shared `queue.json` | Build and test queue: limits, `machines{}`, cleaning, timeout | Re-read when it changes |
@@ -131,7 +131,7 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 
 | File | Content | Secrets |
 |---|---|---|
-| `<config>/place.json` | Where aSup opens (« Lieu de travail »): `{kind: this_pc}`, `{kind: host, name}`, `{kind: device, id, name}`, or `{kind: ask, last}` to ask at each launch; absent: asks once a machine is set up, else this PC | Shared by every profile |
+| `<config>/place.json` | Where aSup opens (« Lieu de travail »): `{kind: this_pc}`, `{kind: host, name}`, `{kind: device, id, name}`, or `{kind: ask, last}` to ask at each launch; absent: asks on a new installation or once a machine is set up, else this PC | Shared by every profile |
 | `<state>/interface/` | On a machine whose aSup shows elsewhere: `aSup.sock`, `aSup.lock`, `serve.log`, `files/` (sent from the PC that shows it, kept 30 days) | |
 | `<config>/hosts.json` | `{hosts:[{name, target}], auto_connect[], hidden[], ssh_configs[], in_projects[]}`; hosts of `~/.ssh/config` are read too | |
 | `<config>/host-secrets.json` | `{host: password}` for SSH passwords to remember | Plain, 0600 |
