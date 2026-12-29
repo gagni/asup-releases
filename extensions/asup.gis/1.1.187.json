@@ -1,0 +1,27 @@
+{
+  "id": "asup.gis",
+  "kind": "addon",
+  "name": "GIS (NetCDF, Zarr, GRIB, GeoTIFF, Shapefile, GeoJSON, KML, GPX, GeoPackage, ArcGIS)",
+  "version": "1.1.187",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.187/asup-gis-linux-x86_64.asupx",
+      "sha256": "3670f357a349a2d8d9278f9f89508020188647a1f7e49f8ce2d52c9d624531b4",
+      "size": 13345232,
+      "version": "1.1.187",
+      "source": "a988653eaabae4b88e15c94dfb884aa9045868415bcc50623d4c442815c54422"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.187/asup-gis-windows-x86_64.asupx",
+      "sha256": "c2e068abf9196dd696d1682c5f17a7d1c5f362a38775b7f2e80a4ae18b4c6c77",
+      "size": 14124009,
+      "version": "1.1.187",
+      "source": "28878643f60034b2725c9d8ef87473dcf08273d6ecd44d0def8f438b082dbbd1"
+    }
+  ]
+}
