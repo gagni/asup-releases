@@ -118,17 +118,15 @@ Copy-Item "$env:TEMP\asup-light-<version>-windows-x86_64\asup.exe" "$dest\asup.e
 
 ## 4. First run
 
-The first start asks where to work: this PC, a machine it finds (WSL, a container, an SSH host) or one typed as
-`user@machine`. On this PC, a welcome assistant then opens. On another machine, aSup is installed there and its own
-assistant opens; from a PC that already has settings, they can be transferred instead. The assistant needs:
+The first start opens a welcome assistant. It needs:
 
 1. A user profile (name of 5 to 32 characters and an email), saved in `<config>/profile.json`.
 2. At least one agent signed in (Claude Code or Codex, see section 6).
 3. An « Extensions » step where every catalog add-on is ticked; « Suivant » installs them in the
    background.
 
-`<config>/setup.json` is `{"shown": false}` while the assistant is due and `{"shown": true}` once it was finished or
-closed. A `settings.json` (`{}` is enough) or a `profile.json` already there skips the question and the assistant.
+`<config>/setup.json` is `{"shown": true}` once the assistant was offered. Pre-seeding
+`profile.json` and `setup.json` to skip it is plausible but not tested.
 
 ## 5. Add-ons (.asupx)
 
