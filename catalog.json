@@ -25,6 +25,33 @@
       ]
     },
     {
+      "id": "asup.gis",
+      "kind": "addon",
+      "name": "GIS (NetCDF, Zarr, GRIB, GeoTIFF, Shapefile, GeoJSON, KML, GPX, GeoPackage, ArcGIS)",
+      "version": "1.1.187",
+      "notes": "",
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.187/asup-gis-linux-x86_64.asupx",
+          "sha256": "3670f357a349a2d8d9278f9f89508020188647a1f7e49f8ce2d52c9d624531b4",
+          "size": 13345232,
+          "version": "1.1.187",
+          "source": "a988653eaabae4b88e15c94dfb884aa9045868415bcc50623d4c442815c54422"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.187/asup-gis-windows-x86_64.asupx",
+          "sha256": "c2e068abf9196dd696d1682c5f17a7d1c5f362a38775b7f2e80a4ae18b4c6c77",
+          "size": 14124009,
+          "version": "1.1.187",
+          "source": "28878643f60034b2725c9d8ef87473dcf08273d6ecd44d0def8f438b082dbbd1"
+        }
+      ]
+    },
+    {
       "id": "asup.dashboards",
       "kind": "addon",
       "name": "asup-dashboards",
@@ -156,33 +183,6 @@
           "size": 10868632,
           "version": "1.1.184",
           "source": "b67f23a09e4c71bc2179ef535dd2f04ddc270a62b4c10af4d0d50fc2b50de6df"
-        }
-      ]
-    },
-    {
-      "id": "asup.netcdf",
-      "kind": "addon",
-      "name": "GIS (NetCDF, Zarr, GRIB, GeoTIFF, Shapefile, GeoJSON, KML, GPX, GeoPackage, ArcGIS)",
-      "version": "1.1.182",
-      "notes": "",
-      "assets": [
-        {
-          "os": "linux",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.182/asup-netcdf-linux-x86_64.asupx",
-          "sha256": "270d7884a98735aa6198a0ec6ff6be2472467bbf82c28220e143fc80b4868b5e",
-          "size": 11399214,
-          "version": "1.1.182",
-          "source": "877586ef8e5ab7a55a74f8c5fb1bd1aa25b4035a591365b7b0d169e2b78152d4"
-        },
-        {
-          "os": "windows",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.182/asup-netcdf-windows-x86_64.asupx",
-          "sha256": "d41c3820e2ffd299f1f92c1f00fbc7cbf8ae14eab34f1fdd0bef522fb18df252",
-          "size": 12086699,
-          "version": "1.1.182",
-          "source": "fafbe2dda3defc3fad0944fcb0a4b97a43317ae5a81795b0df3d2414c6f6a818"
         }
       ]
     },
