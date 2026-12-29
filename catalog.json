@@ -5,22 +5,49 @@
       "id": "asup",
       "kind": "app",
       "name": "aSup",
-      "version": "1.1.174",
-      "notes": "aSup 1.1.174 for Linux and Windows (x86_64).\n\n- **Update:** aSup offers it in its status bar, or run the install command again.\n- **New install:** one command, see [Install](https://github.com/gagni/asup-releases#install).\n- **Check:** every file is listed with its size and SHA-256 in the signed `catalog.json`.\n\n[Features](https://github.com/gagni/asup-releases#features) · [Questions and bug reports](https://github.com/gagni/asup-releases/discussions) · [Security policy](https://github.com/gagni/asup-releases/security/policy)",
+      "version": "1.1.175",
+      "notes": "aSup 1.1.175 for Linux and Windows (x86_64).\n\n- **Update:** aSup offers it in its status bar, or run the install command again.\n- **New install:** one command, see [Install](https://github.com/gagni/asup-releases#install).\n- **Check:** every file is listed with its size and SHA-256 in the signed `catalog.json`.\n\n[Features](https://github.com/gagni/asup-releases#features) · [Questions and bug reports](https://github.com/gagni/asup-releases/discussions) · [Security policy](https://github.com/gagni/asup-releases/security/policy)",
       "assets": [
         {
           "os": "linux",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.174/asup-light-1.1.174-linux-x86_64.tar.zst",
-          "sha256": "d4beea66bbf6c848f80661f1e8b8e902a370390bcc292cc7e2abaf79f0244439",
-          "size": 250132179
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-light-1.1.175-linux-x86_64.tar.zst",
+          "sha256": "cb97d4506768205f4b244ea2a1eabfa671ea2f8aa707eb73ff1a8ce683d313b3",
+          "size": 250675253
         },
         {
           "os": "windows",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.174/asup-light-1.1.174-windows-x86_64.zip",
-          "sha256": "15a3f13a53294efbad7c0d9e531d2bb6e62d1e65467b4ea2fa6445db530b5fd9",
-          "size": 256643064
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-light-1.1.175-windows-x86_64.zip",
+          "sha256": "f3d4da63edad19bb217577b15e8c7f6b31fb5cb1a67fdec21d84f96d117e71b5",
+          "size": 257090847
+        }
+      ]
+    },
+    {
+      "id": "asup.boards",
+      "kind": "addon",
+      "name": "asup-boards",
+      "version": "1.1.175",
+      "notes": "",
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-boards-linux-x86_64.asupx",
+          "sha256": "5da9604a9d0738d3d49291481267cc38e883bbff59798c7ff14ba546ec8cdbba",
+          "size": 10124175,
+          "version": "1.1.175",
+          "source": "1f00b436d379a2d41c9c4cb64cd3d4b19f15c93e0a753f05e925e4fcebcb1801"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-boards-windows-x86_64.asupx",
+          "sha256": "895b18281d6c6db4b3dc6263c1f5932f6fc3382f567b1ebd2dc90f07ebe7a465",
+          "size": 10043858,
+          "version": "1.1.175",
+          "source": "af4cd9a00be0f2b5607bcb6c75cbe8227e9de88ac2e4d5157e77038c7def0e60"
         }
       ]
     },
@@ -28,26 +55,26 @@
       "id": "asup.dashboards",
       "kind": "addon",
       "name": "asup-dashboards",
-      "version": "1.1.174",
+      "version": "1.1.175",
       "notes": "",
       "assets": [
         {
           "os": "linux",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.174/asup-dashboards-linux-x86_64.asupx",
-          "sha256": "91d78850d774c357565c59eb042e9d35276678f9f0450ccb76bed9bdc7748a71",
-          "size": 34949105,
-          "version": "1.1.174",
-          "source": "2e7e6b6247b44d7084f20fccacadc4c25509f99e33dcf83c47490e42d4e2d769"
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-dashboards-linux-x86_64.asupx",
+          "sha256": "05601d27f03577317f731b388fae35808ab45576d7fb758c74ecdd9f145c1e93",
+          "size": 34952953,
+          "version": "1.1.175",
+          "source": "5829043934b3094a1efcf004074b6470c20ba9d5f26c922b36ff31f9089fb125"
         },
         {
           "os": "windows",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.174/asup-dashboards-windows-x86_64.asupx",
-          "sha256": "240e21673196dd7bfbd52ce1dd898b5024a9842f3413cf4d876e3335952f95d9",
-          "size": 24584578,
-          "version": "1.1.174",
-          "source": "074c71ab0e804a460da1c14aeef2c7d24e25b055b547328dc7906e54889fdf95"
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-dashboards-windows-x86_64.asupx",
+          "sha256": "d15ae28ce0e9b8476110af58d669900e48a4137f677ab9483103aa97fd86182c",
+          "size": 24593033,
+          "version": "1.1.175",
+          "source": "e57ef3bb249a5273c3285f99355609fd15af5f4938881f9f5fb14e7c5e9e2bf6"
         }
       ]
     },
@@ -55,26 +82,26 @@
       "id": "asup.images",
       "kind": "addon",
       "name": "asup-images",
-      "version": "1.1.174",
+      "version": "1.1.175",
       "notes": "",
       "assets": [
         {
           "os": "linux",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.174/asup-images-linux-x86_64.asupx",
-          "sha256": "7e972f8fbc2240269cd320d530fc7ce768f2255b349cdf2cffb735d765948b81",
-          "size": 34390801,
-          "version": "1.1.174",
-          "source": "291bee724253c77890fa37ba3dc0430bc51939149a1e800b2f131a7a114d79ea"
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-images-linux-x86_64.asupx",
+          "sha256": "63ffc85660bd270a93db334bb30f2ae6d32f0d2e57497f8894f523cecbd7ef21",
+          "size": 34394511,
+          "version": "1.1.175",
+          "source": "8f146b111d9f0b512e163018226d0858c2709f7b3d94d4475424754a2c703443"
         },
         {
           "os": "windows",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.174/asup-images-windows-x86_64.asupx",
-          "sha256": "e47d77ac115d668f18058915966f2eecd62fa5af367e96877f7b3cb15f3d9855",
-          "size": 26247421,
-          "version": "1.1.174",
-          "source": "273356b280c57c09ae85e0f1de0cad26a605cd8f38ef40a01f2baa2c8d773bd0"
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-images-windows-x86_64.asupx",
+          "sha256": "1223a60330236811bc1aa8dd529cd09c8fc8c2c1652d3916fc69e4acb2f7e868",
+          "size": 26257492,
+          "version": "1.1.175",
+          "source": "c1935f30c7e3dfca7ccff073b3297e169831669069f60a8e2bffcd7976dad7a3"
         }
       ]
     },
@@ -82,26 +109,26 @@
       "id": "asup.vision-engine",
       "kind": "addon",
       "name": "asup-vision-engine",
-      "version": "1.1.174",
+      "version": "1.1.175",
       "notes": "",
       "assets": [
         {
           "os": "linux",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.174/asup-vision-engine-linux-x86_64.asupx",
-          "sha256": "7becc25801cded12c73c34e12d6a0de1fbcfb7b36ab75c300a8670c18aed4ad6",
-          "size": 9793320,
-          "version": "1.1.174",
-          "source": "5b47f643561ac7ab3740881c040933e7f67131582a0776e12449ee3780ddcb7e"
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-vision-engine-linux-x86_64.asupx",
+          "sha256": "7822f235371c77d3072cea17a1a2c30b8795a907387b67598f16a497a1f0250d",
+          "size": 10021681,
+          "version": "1.1.175",
+          "source": "7b646015a0df87a810d3f17989f62a36857a10df49718ae34b8309348bc07615"
         },
         {
           "os": "windows",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.174/asup-vision-engine-windows-x86_64.asupx",
-          "sha256": "a679d86caa89ce9386559542977b9d77446223aa92e9c9ca8b6417e1c6491e0e",
-          "size": 10434687,
-          "version": "1.1.174",
-          "source": "5488aad8243c7d74d875c1836120468f32e6246171fecfabb8cd2796abfaba00"
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.175/asup-vision-engine-windows-x86_64.asupx",
+          "sha256": "96e26eeacce385f97357c9d3bfdb8698911c63063560a0ff518b285cd6e2b741",
+          "size": 10702086,
+          "version": "1.1.175",
+          "source": "1477d9ebbe328dd15ddfaa1fd3eb4b7dfbc77f6959022ea58e38d68e264a92e1"
         }
       ]
     },
@@ -264,33 +291,6 @@
           "size": 8537988,
           "version": "1.1.89",
           "source": "466653868f3bac4a2b9150ddf91da7c2c65e11cffa4ee70308ab592efcdf5cac"
-        }
-      ]
-    },
-    {
-      "id": "asup.boards",
-      "kind": "addon",
-      "name": "asup-boards",
-      "version": "1.1.91",
-      "notes": "",
-      "assets": [
-        {
-          "os": "linux",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.91/asup-boards-linux-x86_64.asupx",
-          "sha256": "39f5243b7ddc373c31af49e79468c85fa63e4f2cf673caea374ad9deebf9f46b",
-          "size": 10124965,
-          "version": "1.1.91",
-          "source": "4eb9e317f96e239869e56f82f0b4b3d1d6d5e48c5a7907e10dbc7be28889519c"
-        },
-        {
-          "os": "windows",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.91/asup-boards-windows-x86_64.asupx",
-          "sha256": "e04c7098ebef6c15078e694ae745da65ce69c380f0c8aaad40e5307cafe250c1",
-          "size": 10043119,
-          "version": "1.1.91",
-          "source": "d2bafc0b30e84d728ea5c6ea0656b0bac3f0940d00cde933df8776c83f1e16dc"
         }
       ]
     },
