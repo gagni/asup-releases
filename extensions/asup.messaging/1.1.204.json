@@ -1,0 +1,27 @@
+{
+  "id": "asup.messaging",
+  "kind": "addon",
+  "name": "asup-messaging",
+  "version": "1.1.204",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.204/asup-messaging-linux-x86_64.asupx",
+      "sha256": "9c55940e6149bba567adcaf9c9dd13f5196df29a5510c4bd8315a77d087d17aa",
+      "size": 2913880,
+      "version": "1.1.204",
+      "source": "cfaa54cac1e0a93528a17d39a6e5817fd399a16b2260b2e1618b87b31b128d1a"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.204/asup-messaging-windows-x86_64.asupx",
+      "sha256": "bfb6055da3a5eeb5ef8cc0c37e2f232289d4a19518b8709fbbb4b6d2ccca051c",
+      "size": 2868781,
+      "version": "1.1.204",
+      "source": "a90370a3d6e359c84f2424469ea118b40e558f88dcfbdfd6aac4bf0b6246755d"
+    }
+  ]
+}
