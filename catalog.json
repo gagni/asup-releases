@@ -25,6 +25,33 @@
       ]
     },
     {
+      "id": "asup.docs-sheets-slides",
+      "kind": "addon",
+      "name": "asup-docs-sheets-slides",
+      "version": "1.1.193",
+      "notes": "",
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.193/asup-docs-sheets-slides-linux-x86_64.asupx",
+          "sha256": "5f1698048e9b1a856641868866faaf1289523bfe33c6262aa814c51890fd2812",
+          "size": 331684108,
+          "version": "1.1.193",
+          "source": "fe70e56ae411536bf4c8f1d3c58c6bd92420f393d6adf903d82837aba9b4d57c"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.193/asup-docs-sheets-slides-windows-x86_64.asupx",
+          "sha256": "8cda4adc78efaa59047931e288529740468c031e2a69ec956cd855c050d9b3fb",
+          "size": 346485501,
+          "version": "1.1.193",
+          "source": "ac2b684d862062f2af981f57e13fbc7ef221168f71e6d1a8206c7ec7d59836ba"
+        }
+      ]
+    },
+    {
       "id": "asup.dashboards",
       "kind": "addon",
       "name": "asup-dashboards",
@@ -93,33 +120,6 @@
           "size": 164983,
           "version": "1.1.192",
           "source": "29b33ab3f499a3ee75cf08312ac11c71e1599f404794a68e5c60782ae87466ed"
-        }
-      ]
-    },
-    {
-      "id": "asup.docs-sheets-slides",
-      "kind": "addon",
-      "name": "asup-docs-sheets-slides",
-      "version": "1.1.190",
-      "notes": "",
-      "assets": [
-        {
-          "os": "linux",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.190/asup-docs-sheets-slides-linux-x86_64.asupx",
-          "sha256": "6157bb86da1f01644fd2ec385bb3ec4c809d70cbdb723ee80cfc8b02dfc7d7ab",
-          "size": 330691791,
-          "version": "1.1.190",
-          "source": "dad4451f1bf3f0b44cac545f316ad5ef737ea62a0970ff17739c0e109e69f677"
-        },
-        {
-          "os": "windows",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.190/asup-docs-sheets-slides-windows-x86_64.asupx",
-          "sha256": "b290a65fa8019a53ebe6343903a2b05512d296ac54f4bc0c9e08f2e6b7648c88",
-          "size": 345368464,
-          "version": "1.1.190",
-          "source": "e0bfba12dadedb4ffa14187a290829f82e816735a3a2bf66f8acc96dde42ead1"
         }
       ]
     },
