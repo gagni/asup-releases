@@ -12,8 +12,9 @@
 
 ## What it adds
 
-- **Five MCP servers, 169 tools**: `asup_word` (53), `asup_excel` (42), `asup_powerpoint` (37), `asup_outlook` (27) and `asup_office` (10) for files and work across applications.
-- **Agents check their work**: pages and slides rendered by Office, so they see what they made.
+- **Five MCP servers, 179 tools**: `asup_word` (54), `asup_excel` (47), `asup_powerpoint` (40), `asup_outlook` (27) and `asup_office` (11) for files and work across applications.
+- **Agents check their work**: pages and slides rendered by Office, so they see what they made, one or several on each picture.
+- **Convert**: a document, workbook or deck as Markdown, HTML, text, PDF or PNG.
 - **Safety net**: backups before changes, a list of the changes and a way back.
 - **Your selection**: agents work on what you selected, with clickable citations.
 - **Business skills** for your agents: reports, analysis, consistency checks before sending.
