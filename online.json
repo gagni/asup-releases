@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "ip": {
+    "page": "https://browserleaks.com/ip/{ip}",
+    "services": [
+      {
+        "name": "ipwho.is",
+        "url": "https://ipwho.is/{ip}",
+        "ip": "/ip",
+        "country": "/country_code",
+        "city": "/city",
+        "operator": "/connection/isp",
+        "asn": "/connection/asn",
+        "datacenter": { "at": "/connection/type", "is": "hosting" }
+      },
+      {
+        "name": "geojs.io",
+        "url": "https://get.geojs.io/v1/ip/geo.json?ip={ips}",
+        "batch": 50,
+        "ip": "/ip",
+        "country": "/country_code",
+        "city": "/city",
+        "operator": "/organization_name",
+        "asn": "/asn"
+      }
+    ],
+    "mobile_networks": [6167, 8374, 9605, 9644, 12912, 13280, 15897, 16232, 20057, 21928, 22085, 25135, 25255, 28403, 38266, 39603, 45271, 51207, 60339]
+  }
+}
