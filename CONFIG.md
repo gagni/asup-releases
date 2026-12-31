@@ -120,6 +120,7 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 | `<config>/skills/` | aSup's global skills: a Claude plugin (`.claude-plugin/plugin.json`, `skills/<name>/SKILL.md`) | Built-in skills are re-synced at start |
 | `<config>/skill-links.json` | Folders of skills linked from elsewhere | Re-read at each agent launch |
 | `<config>/agent-vars.json` | Variables given to agents: `{vars, workspaces, conversations}` | Plain values, 0600 |
+| `<data>/lora/turn-*.jsonl.zst` by default | [LoRA collection](crates/asup-app/src/chat/turns/collection/README.md), one Zstandard frame per live turn | Settings > Agents. `lora_collection` defaults to false. `lora_destination` selects the profile, a PC folder, a saved volume or an S3 URL. Export and cleanup apply to the active location. `lora_retention_months` defaults to 3 and applies even when disabled. |
 | `<config>/command-rules.json`, `compute.json`, `agent-files.json`, `autonomous.json` | Command rules, build/test instructions, agent files (with `spec_driven`, false: the spec-driven mode, `crates/asup-core/src/spec_driven/`), autonomous mode | |
 | `<config>/off-limits/lists.json` | Files and folders the AI may never read: `{everywhere[], workspaces{space id: []}}`; a line is a path (`/srv/keys`, `~/.aws`), a path of the workspace (`./keys`) or a name at any depth (`.env`, `*.pem`) | Re-read when it changes; unreadable, no agent starts; agents cannot write in this folder. See `crates/asup-core/src/off_limits/README.md` |
 | `<data>/session.json`, `past-sessions.json`, `tab-history.json`, `layout.json`, `spaces-session.json` | Open tabs and layout | Rewritten on every tab change by the writer thread (`asup_core::persist`, latest state only), which also encodes all but `past-sessions.json`; 0600 |
@@ -138,7 +139,7 @@ Owner: `crates/asup-app/src/settings/model.rs` (`struct Settings`), defaults in
 | `<config>/servers.json`, `server-groups.json` | Monitoring preferences, the hosts whose aSup server (`serve`) or whole aSup (`interface`, « Lieu de travail ») is kept running, server groups | |
 | `<config>/machines.json`, `machine-tokens.json` | Work machines and the agent tokens copied to them | Plain, 0600 |
 | `<config>/volumes.json` | Storage: `{volumes:[{id, name, type, ...}]}`, `type` = `s3` (`endpoint`, `region`, `bucket`, `access_key`, `secret_key`), `ssh` (`host`, `root`, `user`, `port`, `key`, `password`), `ftp`, `webdav`, `microsoft` | Plain keys and passwords, 0600 |
-| `<config>/datastores.json` | Databases: `{connections:[{name, kind, machine, host, port, user, password, database, read_only (true), options{}}]}`, `kind` = `postgres`, `starrocks`, `mysql`, `redis`, `mongo`, `elastic`, `cassandra`, `leveldb`, `sqlite` | Plain `password`, 0600 |
+| `<config>/datastores.json` | Databases: `{connections:[{name, kind, machine, host, port, user, password_sealed, database, read_only (true), options{}}]}`, `kind` = `postgres`, `starrocks`, `mysql`, `redis`, `mongo`, `elastic`, `cassandra`, `leveldb`, `sqlite` | `password_sealed` (key in `<config>/datastores.key`); a plain `password` is read, then sealed. 0600 |
 | `<config>/brokers.json` | `{connections:[{name, kind, machine, url, address, user, password, token, sasl, insecure}]}` (RabbitMQ, NATS, Kafka; JSON spelling of `kind` not verified) | Plain, 0600 |
 | `<config>/clusters.json` | `{clusters:[{name, access:{type: "Kubeconfig" \| "Direct" \| "Swarm", ...}}]}`; `Kubeconfig`: `host`, `context`, `kubeconfig`, `kubectl`, `sudo`; `Direct`: `url`, `token`, `ca`, `via` | Plain `token`, 0600 |
 | `<config>/observe.json` | `{connections:[{name, kind, machine, url, user, tenant, organization, project, insecure}]}`, `kind` = `loki`, `prometheus`, `alertmanager`, `grafana`, `sentry`, `glitchtip`, `tempo`, `jaeger`, `traefik`, `nginx`, `apache`, `caddy` | Sealed (section 6) |
@@ -222,6 +223,10 @@ AES-256-GCM, `<data>/<dir>/<stem>.sealed` with its key in `<stem>.key` next to i
 | Messaging | `<data>/messaging/secrets.*` | account id | Mattermost or Slack token |
 | Microsoft 365 storage | `<data>/storage/secrets.*` | volume id | OAuth tokens (JSON) |
 | Mail | `<data>/mail/passwords.*` | account id | `{incoming, outgoing, oauth}` |
+
+The passwords of `<config>/datastores.json` are sealed one by one in the file (`password_sealed`), their key in
+`<config>/datastores.key` (`crates/asup-core/src/sealed/field.rs`). Copied without its key, the file keeps its
+connections and asks for their passwords again.
 
 To seed a sealed store from a script: with **no `<stem>.sealed` yet**, write
 `<stem>.json` as `{"<id>": <value>}`. aSup reads it, seals it at the next save and deletes the
@@ -321,5 +326,7 @@ Add a PostgreSQL connection, read-only (`<config>/datastores.json`):
 {"connections": [{"name": "prod-db", "kind": "postgres", "host": "db.example.com",
   "port": 5432, "user": "reader", "password": "...", "database": "app", "read_only": true}]}
 ```
+
+aSup replaces this `password` with `password_sealed` as soon as it reads the file.
 
 After any change, start aSup and check `<data>/logs/errors.jsonl` and the matching view.
