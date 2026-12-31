@@ -1,0 +1,27 @@
+{
+  "id": "asup.tinyasr",
+  "kind": "addon",
+  "name": "asup-tinyasr",
+  "version": "1.1.214",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.214/asup-tinyasr-linux-x86_64.asupx",
+      "sha256": "5cbd93505bb3e0f94f2cc4041eaf83a60227b5201077d604099901647081adc8",
+      "size": 692332,
+      "version": "1.1.214",
+      "source": "0fb72d9ee4c6537c8d011fa0a0be6a8ac9300d5f729d4ecf0adb8a8edbf0fc2d"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.214/asup-tinyasr-windows-x86_64.asupx",
+      "sha256": "d444496bb70700b9fbc29c5fe66d816cb23b81d35a2045f331c4c751bb341659",
+      "size": 592714,
+      "version": "1.1.214",
+      "source": "d261553a80440ef5959ff3bb35401efb3add644b5bc6c798cdd757471e27251e"
+    }
+  ]
+}
