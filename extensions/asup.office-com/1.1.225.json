@@ -1,0 +1,18 @@
+{
+  "id": "asup.office-com",
+  "kind": "addon",
+  "name": "asup-office-microsoft",
+  "version": "1.1.225",
+  "notes": "",
+  "assets": [
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.225/asup-office-com-windows-x86_64.asupx",
+      "sha256": "cb8995e766dbe351b2bc899668cae44500c794acc155eb19d00d21b5690a2d8d",
+      "size": 183598,
+      "version": "1.1.225",
+      "source": "07c0b848122f56038e6030c870856b355cb494021ddbe4e03fe5a00bdec526ca"
+    }
+  ]
+}
