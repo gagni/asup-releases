@@ -1,0 +1,27 @@
+{
+  "id": "asup.gis",
+  "kind": "addon",
+  "name": "asup-gis",
+  "version": "1.1.226",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.226/asup-gis-linux-x86_64.asupx",
+      "sha256": "7b491a87a8389debafe8b9d543a2eb519d007dc24c893c7b31e0de309efa57ef",
+      "size": 13345206,
+      "version": "1.1.226",
+      "source": "d1b8740aff395f1b1ad400ffa2e028086085fa0b67c74b7f1aa17819ae8f88a4"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.226/asup-gis-windows-x86_64.asupx",
+      "sha256": "e00b53ddbb7bc588d8747274cb5c24c38ba6109b1ca4d378d07888ab871afeb0",
+      "size": 14123982,
+      "version": "1.1.226",
+      "source": "53a5f32b874b734e117f66f2efb1853badd952ecec1b7ebe3df6479dbab47633"
+    }
+  ]
+}
