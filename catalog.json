@@ -25,6 +25,33 @@
       ]
     },
     {
+      "id": "asup.gis",
+      "kind": "addon",
+      "name": "asup-gis",
+      "version": "1.1.226",
+      "notes": "",
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.226/asup-gis-linux-x86_64.asupx",
+          "sha256": "7b491a87a8389debafe8b9d543a2eb519d007dc24c893c7b31e0de309efa57ef",
+          "size": 13345206,
+          "version": "1.1.226",
+          "source": "d1b8740aff395f1b1ad400ffa2e028086085fa0b67c74b7f1aa17819ae8f88a4"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.226/asup-gis-windows-x86_64.asupx",
+          "sha256": "e00b53ddbb7bc588d8747274cb5c24c38ba6109b1ca4d378d07888ab871afeb0",
+          "size": 14123982,
+          "version": "1.1.226",
+          "source": "53a5f32b874b734e117f66f2efb1853badd952ecec1b7ebe3df6479dbab47633"
+        }
+      ]
+    },
+    {
       "id": "asup.boards",
       "kind": "addon",
       "name": "asup-boards",
@@ -255,33 +282,6 @@
           "size": 592714,
           "version": "1.1.214",
           "source": "d261553a80440ef5959ff3bb35401efb3add644b5bc6c798cdd757471e27251e"
-        }
-      ]
-    },
-    {
-      "id": "asup.gis",
-      "kind": "addon",
-      "name": "GIS (NetCDF, Zarr, GRIB, GeoTIFF, Shapefile, GeoJSON, KML, GPX, GeoPackage, ArcGIS)",
-      "version": "1.1.187",
-      "notes": "",
-      "assets": [
-        {
-          "os": "linux",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.187/asup-gis-linux-x86_64.asupx",
-          "sha256": "3670f357a349a2d8d9278f9f89508020188647a1f7e49f8ce2d52c9d624531b4",
-          "size": 13345232,
-          "version": "1.1.187",
-          "source": "a988653eaabae4b88e15c94dfb884aa9045868415bcc50623d4c442815c54422"
-        },
-        {
-          "os": "windows",
-          "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.187/asup-gis-windows-x86_64.asupx",
-          "sha256": "c2e068abf9196dd696d1682c5f17a7d1c5f362a38775b7f2e80a4ae18b4c6c77",
-          "size": 14124009,
-          "version": "1.1.187",
-          "source": "28878643f60034b2725c9d8ef87473dcf08273d6ecd44d0def8f438b082dbbd1"
         }
       ]
     },
