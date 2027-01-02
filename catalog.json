@@ -5,22 +5,22 @@
       "id": "asup",
       "kind": "app",
       "name": "aSup",
-      "version": "1.1.247",
-      "notes": "aSup 1.1.247 for Linux and Windows (x86_64).\n\n- **Update:** aSup offers it in its status bar, or run the install command again.\n- **New install:** one command, see [Install](https://github.com/gagni/asup-releases#install).\n- **Check:** every file is listed with its size and SHA-256 in the signed `catalog.json`.\n\n[Features](https://github.com/gagni/asup-releases#features) · [Questions and bug reports](https://github.com/gagni/asup-releases/discussions) · [Security policy](https://github.com/gagni/asup-releases/security/policy)",
+      "version": "1.1.248",
+      "notes": "aSup 1.1.248 for Linux and Windows (x86_64).\n\n- **Update:** aSup offers it in its status bar, or run the install command again.\n- **New install:** one command, see [Install](https://github.com/gagni/asup-releases#install).\n- **Check:** every file is listed with its size and SHA-256 in the signed `catalog.json`.\n\n[Features](https://github.com/gagni/asup-releases#features) · [Questions and bug reports](https://github.com/gagni/asup-releases/discussions) · [Security policy](https://github.com/gagni/asup-releases/security/policy)",
       "assets": [
         {
           "os": "linux",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.247/asup-light-1.1.247-linux-x86_64.tar.zst",
-          "sha256": "1d7bac09987ff9f0f276ce7b7d3192a9e4a9a5431b4330dcad045995c3a4b9af",
-          "size": 269832820
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.248/asup-light-1.1.248-linux-x86_64.tar.zst",
+          "sha256": "9db0e4426fb5d28d4398d1131f2a27f3cce5b993ee0f448474571219759df64d",
+          "size": 269519031
         },
         {
           "os": "windows",
           "arch": "x86_64",
-          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.247/asup-light-1.1.247-windows-x86_64.zip",
-          "sha256": "7c40ff72948594996e8d5f29243d9f6e422aec599a0a12c734b61205b78da801",
-          "size": 273949112
+          "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.248/asup-light-1.1.248-windows-x86_64.zip",
+          "sha256": "689a9a0189d7b1a6262428e2e84adcf8a2b99270f2efe6f449c4498122fac3e4",
+          "size": 274101046
         }
       ]
     },
