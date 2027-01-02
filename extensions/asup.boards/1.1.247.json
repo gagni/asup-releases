@@ -1,0 +1,27 @@
+{
+  "id": "asup.boards",
+  "kind": "addon",
+  "name": "asup-boards",
+  "version": "1.1.247",
+  "notes": "",
+  "assets": [
+    {
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.247/asup-boards-linux-x86_64.asupx",
+      "sha256": "fe7d0e91d4f0164dc98797f05236917090385cee9023f0aa2dc570efcbfcf4ff",
+      "size": 10132719,
+      "version": "1.1.247",
+      "source": "d8fcf47b861249d95b8a633e3462804939c355907028e2b9b141158f76e78323"
+    },
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "url": "https://github.com/gagni/asup-releases/releases/download/v1.1.247/asup-boards-windows-x86_64.asupx",
+      "sha256": "00f07dbfeafb4194fd0a7cc3dabd8bfd1e39ce6f67ce327369388db61801559c",
+      "size": 10054171,
+      "version": "1.1.247",
+      "source": "eada5fe293783bf8987b2c8c473d4725d75d2d70643a736b0dc8e53f3a7e6244"
+    }
+  ]
+}
