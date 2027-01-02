@@ -214,7 +214,7 @@ folders (`~/.claude`, `~/.codex`).
 ### Sealed stores
 
 AES-256-GCM, `<data>/<dir>/<stem>.sealed` with its key in `<stem>.key` next to it
-(`crates/asup-core/src/sealed.rs`). Values are by id:
+(`crates/base/src/sealed.rs`). Values are by id:
 
 | Store | Files | Id | Value |
 |---|---|---|---|
@@ -225,7 +225,7 @@ AES-256-GCM, `<data>/<dir>/<stem>.sealed` with its key in `<stem>.key` next to i
 | Mail | `<data>/mail/passwords.*` | account id | `{incoming, outgoing, oauth}` |
 
 The passwords of `<config>/datastores.json` are sealed one by one in the file (`password_sealed`), their key in
-`<config>/datastores.key` (`crates/asup-core/src/sealed/field.rs`). Copied without its key, the file keeps its
+`<config>/datastores.key` (`crates/base/src/sealed/field.rs`). Copied without its key, the file keeps its
 connections and asks for their passwords again.
 
 To seed a sealed store from a script: with **no `<stem>.sealed` yet**, write
